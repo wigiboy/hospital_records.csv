@@ -1,0 +1,1201 @@
+patient_id,gender,blood_type,department,attending_doctor,patient_status,payment_method,ward_type,age,bill_amount_php,length_of_stay_days,admission_date,discharge_date
+PH00001,Male,O+,Oncology,Dr. Garcia,Discharged,Cash,Private,3,7217.15,16,2024-10-16,2024-11-01
+PH00002,Female,A-,Pediatrics,Dr. Torres,Referred,Cash,General,52,181264.12,41,2023-04-25,2023-06-05
+PH00003,Male,B-,Dermatology,Dr. Lim,Referred,PhilHealth,ICU,47,10056.68,34,2023-01-26,2023-03-01
+PH00004,Male,A-,Oncology,Dr. Bautista,Discharged,PhilHealth,Private,13,149628.66,37,2023-10-09,2023-11-15
+PH00005,Male,O+,Neurology,Dr. Lim,Discharged,HMO,General,80,135720.06,22,2023-09-08,2023-09-30
+PH00006,Female,O-,Cardiology,Dr. Santos,Deceased,Senior Citizen Discount,General,55,242266.04,17,2023-08-17,2023-09-03
+PH00007,Male,O+,Emergency,Dr. Dela Rosa,Discharged,Senior Citizen Discount,Semi-Private,21,122084.86,23,2023-05-23,2023-06-15
+PH00008,Male,O-,Dermatology,Dr. Garcia,Under Observation,Senior Citizen Discount,Pay Ward,66,17773.16,36,2023-04-15,2023-05-21
+PH00009,Male,A+,Dermatology,Dr. Lim,Admitted,HMO,Private,54,138818.62,9,2024-11-23,2024-12-02
+PH00010,Female,O+,Neurology,Dr. Dela Rosa,Discharged,Senior Citizen Discount,Semi-Private,27,210591.85,2,2024-07-12,2024-07-14
+PH00011,Male,A+,Neurology,Dr. Reyes,Discharged,Senior Citizen Discount,ICU,38,249218.62,32,2023-03-31,2023-05-02
+PH00012,Male,B-,Orthopedics,Dr. Reyes,Discharged,Cash,Pay Ward,90,108725.11,22,2024-08-27,2024-09-18
+PH00013,Male,A-,Dermatology,Dr. Dela Rosa,Under Observation,PhilHealth,Private,58,81434.09,43,2024-03-08,2024-04-20
+PH00014,Male,O-,Orthopedics,Dr. Dela Rosa,Discharged,PhilHealth,General,62,226850.02,13,2023-02-02,2023-02-15
+PH00015,Female,A-,Orthopedics,Dr. Santos,Discharged,Cash,Private,46,49428.05,8,2023-01-31,2023-02-08
+PH00016,Male,A+,Emergency,Dr. Bautista,Discharged,Cash,General,89,154626.37,1,2023-04-06,2023-04-07
+PH00017,Female,O-,Orthopedics,Dr. Garcia,Admitted,Cash,Pay Ward,11,102617.18,17,2023-08-12,2023-08-29
+PH00018,Female,A-,Oncology,Dr. Cruz,Under Observation,PhilHealth,General,72,12188.43,12,2023-08-27,2023-09-08
+PH00019,Female,O+,Pediatrics,Dr. Santos,Deceased,Senior Citizen Discount,ICU,8,88127.54,4,2024-06-01,2024-06-05
+PH00020,Male,B+,Cardiology,Dr. Bautista,Discharged,Cash,General,71,67776.67,13,2024-09-08,2024-09-21
+PH00021,Female,A+,Neurology,Dr. Dela Rosa,Under Observation,HMO,ICU,64,172150.61,31,2023-01-28,2023-02-28
+PH00022,Male,A-,Oncology,Dr. Cruz,Under Observation,Cash,Pay Ward,21,237300.04,41,2024-07-28,2024-09-07
+PH00023,Female,A+,Cardiology,Dr. Dela Rosa,Admitted,Credit Card,Pay Ward,72,68475.7,7,2023-07-23,2023-07-30
+PH00024,Female,AB+,Dermatology,Dr. Dela Rosa,Referred,Cash,Private,63,203243.55,23,2024-10-27,2024-11-19
+PH00025,Female,A+,Dermatology,Dr. Reyes,Discharged,PhilHealth,ICU,85,15729.23,24,2024-07-12,2024-08-05
+PH00026,Female,O-,Dermatology,Dr. Reyes,Discharged,Cash,ICU,64,135454.01,5,2024-03-05,2024-03-10
+PH00027,Female,AB+,Oncology,Dr. Cruz,Under Observation,Credit Card,Semi-Private,20,19496.42,5,2023-08-14,2023-08-19
+PH00028,Female,AB-,Oncology,Dr. Santos,Discharged,HMO,Semi-Private,8,233640.18,17,2024-04-04,2024-04-21
+PH00029,Female,O-,Neurology,Dr. Reyes,Under Observation,Senior Citizen Discount,Semi-Private,58,192055.12,30,2024-08-26,2024-09-25
+PH00030,Female,B+,Pediatrics,Dr. Garcia,Referred,Cash,General,46,165171.58,9,2023-10-12,2023-10-21
+PH00031,Male,AB+,Orthopedics,Dr. Dela Rosa,Discharged,Credit Card,Semi-Private,31,206326.3,6,2023-01-07,2023-01-13
+PH00032,Male,AB-,Dermatology,Dr. Torres,Referred,Credit Card,ICU,93,162584.91,25,2023-06-13,2023-07-08
+PH00033,Female,O+,Emergency,Dr. Lim,Discharged,HMO,General,9,242298.21,19,2024-03-08,2024-03-27
+PH00034,Female,A+,Pediatrics,Dr. Cruz,Discharged,PhilHealth,Pay Ward,15,179061.57,16,2023-12-15,2023-12-31
+PH00035,Female,A-,Emergency,Dr. Cruz,Admitted,Cash,Private,94,231315.34,21,2023-10-12,2023-11-02
+PH00036,Male,B-,Neurology,Dr. Reyes,Referred,Credit Card,Semi-Private,26,130248.71,2,2023-06-09,2023-06-11
+PH00037,Female,A+,Neurology,Dr. Santos,Discharged,HMO,Pay Ward,10,31031.97,10,2023-08-09,2023-08-19
+PH00038,Male,AB-,Neurology,Dr. Dela Rosa,Discharged,Senior Citizen Discount,ICU,29,132988.07,16,2023-12-11,2023-12-27
+PH00039,Male,A+,Cardiology,Dr. Garcia,Admitted,Credit Card,Private,80,33464.46,37,2023-04-15,2023-05-22
+PH00040,Male,B+,Emergency,Dr. Santos,Admitted,HMO,Pay Ward,36,148938.38,15,2023-04-05,2023-04-20
+PH00041,Male,O+,Pediatrics,Dr. Bautista,Admitted,PhilHealth,Private,84,121658.28,13,2024-01-25,2024-02-07
+PH00042,Male,B-,Pediatrics,Dr. Bautista,Discharged,PhilHealth,Semi-Private,37,156398.7,13,2023-04-10,2023-04-23
+PH00043,Female,AB+,Oncology,Dr. Torres,Discharged,Credit Card,ICU,86,4491.65,32,2024-01-03,2024-02-04
+PH00044,Female,AB+,Oncology,Dr. Reyes,Discharged,Credit Card,Private,71,50320.44,8,2023-12-19,2023-12-27
+PH00045,Female,AB+,Dermatology,Dr. Reyes,Under Observation,Cash,Pay Ward,23,123849.95,43,2024-09-10,2024-10-23
+PH00046,Female,AB-,Oncology,Dr. Reyes,Discharged,HMO,Semi-Private,41,237724.88,18,2023-09-28,2023-10-16
+PH00047,Female,O-,Neurology,Dr. Torres,Discharged,Credit Card,Semi-Private,93,97135.04,36,2023-02-14,2023-03-22
+PH00048,Male,O-,Pediatrics,Dr. Bautista,Referred,Cash,Pay Ward,80,107244.26,26,2024-04-15,2024-05-11
+PH00049,Female,A-,Emergency,Dr. Santos,Discharged,Cash,Pay Ward,28,179244.63,10,2024-07-03,2024-07-13
+PH00050,Female,B-,Neurology,Dr. Torres,Deceased,Credit Card,Private,48,151740.6,31,2023-05-08,2023-06-08
+PH00051,Male,AB+,Cardiology,Dr. Torres,Admitted,PhilHealth,General,38,76133.69,33,2024-01-23,2024-02-25
+PH00052,Female,O-,Oncology,Dr. Santos,Under Observation,HMO,Semi-Private,31,103882.47,29,2023-03-22,2023-04-20
+PH00053,Male,AB-,Neurology,Dr. Reyes,Discharged,HMO,Private,14,55989.55,5,2024-07-19,2024-07-24
+PH00054,Female,A-,Neurology,Dr. Garcia,Discharged,PhilHealth,Pay Ward,73,241573.32,13,2023-10-28,2023-11-10
+PH00055,Male,O+,Cardiology,Dr. Santos,Admitted,Credit Card,Private,91,34397.33,1,2024-10-05,2024-10-06
+PH00056,Female,A-,Orthopedics,Dr. Bautista,Under Observation,HMO,Pay Ward,88,94215.52,23,2024-09-25,2024-10-18
+PH00057,Female,O-,Pediatrics,Dr. Cruz,Admitted,Credit Card,ICU,77,8408.07,40,2024-01-06,2024-02-15
+PH00058,Male,B+,Emergency,Dr. Dela Rosa,Discharged,Credit Card,Pay Ward,90,57001.31,3,2024-08-14,2024-08-17
+PH00059,Male,AB-,Dermatology,Dr. Cruz,Under Observation,Cash,Pay Ward,29,195556.84,3,2023-07-16,2023-07-19
+PH00060,Male,B+,Orthopedics,Dr. Lim,Under Observation,PhilHealth,Pay Ward,51,51891.46,7,2023-03-13,2023-03-20
+PH00061,Male,AB+,Oncology,Dr. Lim,Admitted,Credit Card,General,49,21855.72,36,2023-02-16,2023-03-24
+PH00062,Male,B+,Neurology,Dr. Torres,Under Observation,Senior Citizen Discount,Pay Ward,43,119664.39,35,2024-11-08,2024-12-13
+PH00063,Male,AB+,Cardiology,Dr. Dela Rosa,Under Observation,PhilHealth,Semi-Private,92,4472.37,15,2023-08-22,2023-09-06
+PH00064,Male,AB+,Cardiology,Dr. Cruz,Admitted,HMO,Semi-Private,92,23022.01,40,2023-10-24,2023-12-03
+PH00065,Male,O-,Pediatrics,Dr. Garcia,Discharged,Cash,Private,72,202291.22,3,2023-03-23,2023-03-26
+PH00066,Female,B+,Orthopedics,Dr. Reyes,Discharged,HMO,General,87,193325.39,29,2023-08-27,2023-09-25
+PH00067,Female,AB+,Dermatology,Dr. Bautista,Discharged,HMO,Private,93,228954.43,30,2023-04-14,2023-05-14
+PH00068,Male,B-,Pediatrics,Dr. Lim,Discharged,PhilHealth,Semi-Private,5,213919.83,39,2024-01-25,2024-03-04
+PH00069,Female,O+,Neurology,Dr. Garcia,Discharged,HMO,Semi-Private,42,171427.54,18,2023-10-12,2023-10-30
+PH00070,Female,A-,Pediatrics,Dr. Bautista,Discharged,Credit Card,ICU,7,14978.55,11,2024-04-09,2024-04-20
+PH00071,Female,A-,Emergency,Dr. Bautista,Discharged,HMO,Pay Ward,42,196146.46,43,2024-10-12,2024-11-24
+PH00072,Female,O-,Cardiology,Dr. Reyes,Discharged,Cash,Semi-Private,36,211686.68,38,2024-01-09,2024-02-16
+PH00073,Male,B+,Cardiology,Dr. Dela Rosa,Under Observation,Cash,Private,27,200172.37,40,2023-06-16,2023-07-26
+PH00074,Female,B+,Oncology,Dr. Torres,Referred,Senior Citizen Discount,Private,58,128102.8,1,2024-01-15,2024-01-16
+PH00075,Male,AB+,Oncology,Dr. Cruz,Discharged,Cash,Pay Ward,46,59759.66,29,2023-12-30,2024-01-28
+PH00076,Female,AB-,Dermatology,Dr. Reyes,Referred,HMO,Pay Ward,66,211641.83,10,2023-08-03,2023-08-13
+PH00077,Female,A+,Neurology,Dr. Garcia,Discharged,Cash,ICU,25,182336.38,28,2024-11-17,2024-12-15
+PH00078,Female,AB+,Emergency,Dr. Torres,Discharged,PhilHealth,General,73,245228.77,31,2023-10-01,2023-11-01
+PH00079,Male,O+,Orthopedics,Dr. Garcia,Discharged,Cash,Private,27,40611.76,19,2024-11-30,2024-12-19
+PH00080,Female,B-,Pediatrics,Dr. Torres,Discharged,Credit Card,Pay Ward,1,57964.82,3,2024-10-25,2024-10-28
+PH00081,Male,A-,Dermatology,Dr. Dela Rosa,Under Observation,PhilHealth,Private,87,54525.94,36,2023-03-15,2023-04-20
+PH00082,Female,AB+,Neurology,Dr. Lim,Admitted,Senior Citizen Discount,Pay Ward,74,198549.86,43,2024-09-15,2024-10-28
+PH00083,Male,A+,Oncology,Dr. Garcia,Discharged,Credit Card,Semi-Private,42,48353.01,15,2024-10-12,2024-10-27
+PH00084,Female,A+,Pediatrics,Dr. Reyes,Discharged,HMO,Private,52,18531.64,33,2023-06-25,2023-07-28
+PH00085,Male,AB+,Oncology,Dr. Torres,Discharged,HMO,Semi-Private,25,249643.08,41,2024-06-30,2024-08-10
+PH00086,Male,O-,Pediatrics,Dr. Torres,Discharged,HMO,Private,54,8154.67,43,2023-09-08,2023-10-21
+PH00087,Female,A-,Orthopedics,Dr. Bautista,Discharged,Credit Card,General,67,209140.53,26,2023-06-17,2023-07-13
+PH00088,Male,O-,Neurology,Dr. Bautista,Discharged,Credit Card,ICU,6,92610.98,16,2024-04-18,2024-05-04
+PH00089,Female,B-,Pediatrics,Dr. Santos,Under Observation,Credit Card,Semi-Private,58,210720.63,36,2024-01-24,2024-02-29
+PH00090,Female,A+,Emergency,Dr. Garcia,Referred,PhilHealth,Pay Ward,70,139545.88,33,2023-10-04,2023-11-06
+PH00091,Female,A+,Dermatology,Dr. Bautista,Discharged,PhilHealth,General,53,225604.54,20,2024-10-17,2024-11-06
+PH00092,Female,O+,Cardiology,Dr. Santos,Referred,HMO,Private,66,231695.86,13,2024-07-24,2024-08-06
+PH00093,Female,B-,Emergency,Dr. Lim,Discharged,Cash,Semi-Private,58,4256.35,33,2023-08-13,2023-09-15
+PH00094,Female,A+,Emergency,Dr. Lim,Discharged,HMO,Private,82,20702.22,5,2023-11-29,2023-12-04
+PH00095,Female,B-,Dermatology,Dr. Bautista,Discharged,Senior Citizen Discount,Private,87,64088.96,37,2023-02-27,2023-04-05
+PH00096,Female,A-,Cardiology,Dr. Garcia,Admitted,PhilHealth,Private,2,167990.22,14,2023-08-23,2023-09-06
+PH00097,Female,B+,Emergency,Dr. Torres,Deceased,Credit Card,ICU,76,222291.5,27,2023-02-02,2023-03-01
+PH00098,Female,A+,Pediatrics,Dr. Cruz,Admitted,PhilHealth,ICU,22,116065.6,23,2023-11-20,2023-12-13
+PH00099,Female,O+,Pediatrics,Dr. Dela Rosa,Discharged,Credit Card,Pay Ward,37,152529.33,14,2024-02-15,2024-02-29
+PH00100,Male,A-,Pediatrics,Dr. Garcia,Admitted,Senior Citizen Discount,Semi-Private,20,48747.96,40,2023-10-02,2023-11-11
+PH00101,Male,AB+,Cardiology,Dr. Dela Rosa,Discharged,Senior Citizen Discount,General,24,201631.77,4,2023-03-09,2023-03-13
+PH00102,Female,B-,Emergency,Dr. Reyes,Referred,PhilHealth,General,84,241897.37,39,2023-08-05,2023-09-13
+PH00103,Female,AB+,Cardiology,Dr. Lim,Discharged,Credit Card,General,65,68612.54,19,2024-08-03,2024-08-22
+PH00104,Female,O-,Pediatrics,Dr. Bautista,Discharged,Senior Citizen Discount,Private,65,124716.84,4,2023-11-19,2023-11-23
+PH00105,Female,A-,Dermatology,Dr. Bautista,Admitted,HMO,ICU,81,23356.8,30,2023-08-06,2023-09-05
+PH00106,Female,AB+,Emergency,Dr. Dela Rosa,Admitted,HMO,Semi-Private,1,140665.89,19,2024-11-02,2024-11-21
+PH00107,Female,AB-,Emergency,Dr. Torres,Discharged,Credit Card,Private,94,126690.29,31,2024-05-26,2024-06-26
+PH00108,Female,AB-,Oncology,Dr. Dela Rosa,Admitted,PhilHealth,ICU,3,37820.25,31,2024-02-10,2024-03-12
+PH00109,Female,A+,Oncology,Dr. Reyes,Discharged,Senior Citizen Discount,ICU,46,111632.42,9,2024-10-20,2024-10-29
+PH00110,Male,B-,Orthopedics,Dr. Torres,Admitted,PhilHealth,Semi-Private,55,84857.95,13,2024-04-14,2024-04-27
+PH00111,Female,B+,Neurology,Dr. Reyes,Under Observation,HMO,Semi-Private,75,131414.06,14,2023-05-27,2023-06-10
+PH00112,Male,A-,Oncology,Dr. Cruz,Under Observation,Senior Citizen Discount,Semi-Private,88,147242.28,10,2023-09-29,2023-10-09
+PH00113,Female,A+,Cardiology,Dr. Lim,Admitted,PhilHealth,Private,86,4106.9,31,2023-05-23,2023-06-23
+PH00114,Female,O+,Oncology,Dr. Bautista,Discharged,Cash,Pay Ward,64,190729.48,37,2023-09-10,2023-10-17
+PH00115,Male,O-,Orthopedics,Dr. Bautista,Discharged,Credit Card,Semi-Private,45,178827.54,23,2024-07-28,2024-08-20
+PH00116,Female,B-,Emergency,Dr. Cruz,Under Observation,Credit Card,Pay Ward,26,92839.02,27,2024-07-05,2024-08-01
+PH00117,Male,A-,Orthopedics,Dr. Santos,Discharged,Cash,Private,77,15128.11,6,2023-09-27,2023-10-03
+PH00118,Female,AB-,Emergency,Dr. Lim,Discharged,HMO,Pay Ward,65,189223.27,26,2024-08-21,2024-09-16
+PH00119,Female,A-,Dermatology,Dr. Torres,Discharged,Senior Citizen Discount,General,24,238883.44,2,2024-03-14,2024-03-16
+PH00120,Male,B+,Dermatology,Dr. Cruz,Discharged,Credit Card,Pay Ward,74,61557.6,13,2024-08-20,2024-09-02
+PH00121,Female,AB-,Emergency,Dr. Torres,Admitted,Cash,Semi-Private,35,82234.1,19,2024-02-13,2024-03-03
+PH00122,Male,B+,Neurology,Dr. Dela Rosa,Discharged,Cash,Private,24,47585.6,1,2024-01-06,2024-01-07
+PH00123,Female,O+,Oncology,Dr. Garcia,Admitted,HMO,Semi-Private,28,145080.16,40,2023-08-13,2023-09-22
+PH00124,Male,O-,Cardiology,Dr. Bautista,Discharged,HMO,General,80,40400.67,32,2023-05-22,2023-06-23
+PH00125,Male,O+,Cardiology,Dr. Torres,Discharged,PhilHealth,Semi-Private,16,90336.1,22,2024-06-05,2024-06-27
+PH00126,Female,A+,Pediatrics,Dr. Reyes,Discharged,Credit Card,Semi-Private,59,174859.23,29,2024-05-20,2024-06-18
+PH00127,Female,A+,Emergency,Dr. Torres,Discharged,PhilHealth,Semi-Private,81,140908.76,2,2023-04-04,2023-04-06
+PH00128,Male,O+,Cardiology,Dr. Garcia,Discharged,Cash,ICU,54,97842.72,40,2023-02-18,2023-03-30
+PH00129,Female,O-,Neurology,Dr. Lim,Admitted,Senior Citizen Discount,General,79,106221.9,38,2023-04-23,2023-05-31
+PH00130,Female,O+,Emergency,Dr. Bautista,Discharged,Senior Citizen Discount,Semi-Private,16,141403.5,11,2023-06-06,2023-06-17
+PH00131,Female,O-,Neurology,Dr. Dela Rosa,Under Observation,HMO,Semi-Private,15,3454.45,17,2024-10-04,2024-10-21
+PH00132,Male,O-,Cardiology,Dr. Cruz,Discharged,Senior Citizen Discount,Semi-Private,11,21470.45,43,2023-06-13,2023-07-26
+PH00133,Male,AB+,Cardiology,Dr. Dela Rosa,Discharged,Senior Citizen Discount,Private,65,220552.0,8,2024-11-27,2024-12-05
+PH00134,Male,AB-,Pediatrics,Dr. Garcia,Admitted,Senior Citizen Discount,ICU,79,21313.99,22,2024-03-08,2024-03-30
+PH00135,Male,B-,Cardiology,Dr. Bautista,Discharged,Cash,Private,90,177287.29,4,2024-09-02,2024-09-06
+PH00136,Male,O-,Emergency,Dr. Torres,Discharged,Senior Citizen Discount,ICU,68,230169.46,11,2023-03-07,2023-03-18
+PH00137,Male,B+,Dermatology,Dr. Lim,Discharged,Senior Citizen Discount,Semi-Private,43,69129.53,8,2024-01-30,2024-02-07
+PH00138,Male,O-,Emergency,Dr. Santos,Discharged,Senior Citizen Discount,General,69,93881.88,9,2024-01-26,2024-02-04
+PH00139,Male,O-,Emergency,Dr. Lim,Under Observation,PhilHealth,Pay Ward,13,143092.51,26,2024-09-02,2024-09-28
+PH00140,Male,O-,Pediatrics,Dr. Santos,Discharged,Cash,Pay Ward,10,220663.82,2,2024-04-24,2024-04-26
+PH00141,Female,AB+,Pediatrics,Dr. Reyes,Under Observation,HMO,Semi-Private,75,235592.59,16,2024-06-25,2024-07-11
+PH00142,Male,AB-,Cardiology,Dr. Lim,Referred,PhilHealth,Private,82,185411.69,31,2023-09-15,2023-10-16
+PH00143,Female,AB+,Orthopedics,Dr. Bautista,Discharged,Credit Card,General,41,23481.7,6,2024-07-20,2024-07-26
+PH00144,Female,A+,Orthopedics,Dr. Santos,Referred,Cash,ICU,50,167950.23,21,2023-01-12,2023-02-02
+PH00145,Female,AB+,Pediatrics,Dr. Cruz,Discharged,Cash,Semi-Private,87,103755.32,26,2024-11-27,2024-12-23
+PH00146,Male,B+,Cardiology,Dr. Bautista,Referred,Credit Card,General,71,118733.85,19,2023-04-28,2023-05-17
+PH00147,Male,B+,Orthopedics,Dr. Cruz,Discharged,Credit Card,General,59,14188.8,28,2024-11-29,2024-12-27
+PH00148,Male,AB+,Cardiology,Dr. Lim,Admitted,Credit Card,ICU,39,49383.41,8,2024-07-03,2024-07-11
+PH00149,Male,AB-,Cardiology,Dr. Cruz,Discharged,HMO,General,3,198047.37,14,2023-10-01,2023-10-15
+PH00150,Female,O+,Cardiology,Dr. Santos,Discharged,Senior Citizen Discount,Private,76,114581.79,24,2024-10-18,2024-11-11
+PH00151,Male,B-,Oncology,Dr. Bautista,Admitted,Cash,Private,7,76812.24,44,2023-12-15,2024-01-28
+PH00152,Male,AB-,Emergency,Dr. Torres,Admitted,Senior Citizen Discount,Private,49,97236.73,37,2023-04-25,2023-06-01
+PH00153,Male,AB+,Cardiology,Dr. Garcia,Discharged,Senior Citizen Discount,General,26,213891.08,26,2023-10-28,2023-11-23
+PH00154,Male,O-,Oncology,Dr. Santos,Discharged,Credit Card,Private,33,187751.76,31,2024-03-21,2024-04-21
+PH00155,Male,A-,Pediatrics,Dr. Santos,Admitted,HMO,ICU,48,69534.22,32,2023-06-11,2023-07-13
+PH00156,Female,B-,Orthopedics,Dr. Torres,Admitted,PhilHealth,General,79,31140.46,41,2024-04-09,2024-05-20
+PH00157,Male,B-,Emergency,Dr. Bautista,Referred,HMO,Pay Ward,2,64495.56,2,2023-01-04,2023-01-06
+PH00158,Female,B+,Dermatology,Dr. Bautista,Under Observation,Senior Citizen Discount,General,71,230347.6,25,2023-09-27,2023-10-22
+PH00159,Male,B-,Orthopedics,Dr. Dela Rosa,Referred,HMO,ICU,32,146234.03,44,2024-05-27,2024-07-10
+PH00160,Female,AB+,Emergency,Dr. Lim,Admitted,Credit Card,Pay Ward,4,134303.09,2,2023-07-02,2023-07-04
+PH00161,Male,O-,Dermatology,Dr. Cruz,Discharged,PhilHealth,General,20,149905.61,42,2024-06-03,2024-07-15
+PH00162,Male,O-,Orthopedics,Dr. Lim,Discharged,Credit Card,Private,36,92775.01,1,2023-04-19,2023-04-20
+PH00163,Female,A+,Emergency,Dr. Torres,Under Observation,PhilHealth,Semi-Private,32,202162.54,36,2024-10-02,2024-11-07
+PH00164,Female,O-,Orthopedics,Dr. Lim,Admitted,Senior Citizen Discount,Semi-Private,28,131774.99,12,2023-11-02,2023-11-14
+PH00165,Female,AB-,Orthopedics,Dr. Torres,Discharged,PhilHealth,Private,77,30953.48,9,2024-10-16,2024-10-25
+PH00166,Male,O-,Dermatology,Dr. Bautista,Discharged,PhilHealth,Semi-Private,1,34008.15,36,2024-06-03,2024-07-09
+PH00167,Female,B+,Orthopedics,Dr. Cruz,Referred,PhilHealth,Semi-Private,60,135141.07,41,2024-09-15,2024-10-26
+PH00168,Male,O-,Orthopedics,Dr. Lim,Discharged,HMO,Private,56,234269.41,28,2023-07-23,2023-08-20
+PH00169,Male,A+,Dermatology,Dr. Santos,Discharged,HMO,Private,35,78471.33,38,2023-06-06,2023-07-14
+PH00170,Female,A-,Pediatrics,Dr. Reyes,Discharged,Senior Citizen Discount,General,30,217646.21,33,2024-01-18,2024-02-20
+PH00171,Female,AB+,Cardiology,Dr. Dela Rosa,Discharged,PhilHealth,General,54,191495.71,42,2023-06-15,2023-07-27
+PH00172,Male,B+,Neurology,Dr. Garcia,Discharged,Cash,Private,36,63457.49,22,2024-07-06,2024-07-28
+PH00173,Male,AB-,Oncology,Dr. Santos,Discharged,Senior Citizen Discount,ICU,55,11012.51,25,2024-06-27,2024-07-22
+PH00174,Female,A-,Neurology,Dr. Bautista,Discharged,PhilHealth,Semi-Private,89,27258.12,18,2023-01-01,2023-01-19
+PH00175,Female,B+,Neurology,Dr. Garcia,Under Observation,PhilHealth,General,80,182666.5,6,2024-09-05,2024-09-11
+PH00176,Female,O+,Emergency,Dr. Reyes,Discharged,HMO,Semi-Private,58,51518.1,18,2023-11-28,2023-12-16
+PH00177,Male,B-,Cardiology,Dr. Reyes,Under Observation,Senior Citizen Discount,Pay Ward,83,94075.19,16,2024-05-15,2024-05-31
+PH00178,Male,O+,Emergency,Dr. Cruz,Under Observation,PhilHealth,Private,65,126421.39,15,2023-01-20,2023-02-04
+PH00179,Male,O-,Cardiology,Dr. Garcia,Discharged,PhilHealth,ICU,69,181916.11,8,2023-04-25,2023-05-03
+PH00180,Male,A-,Dermatology,Dr. Cruz,Admitted,Senior Citizen Discount,Pay Ward,51,30081.34,13,2024-01-07,2024-01-20
+PH00181,Male,O-,Dermatology,Dr. Santos,Discharged,Cash,Pay Ward,22,102778.87,43,2023-11-11,2023-12-24
+PH00182,Male,B-,Cardiology,Dr. Torres,Referred,Senior Citizen Discount,Pay Ward,88,122298.08,7,2023-09-03,2023-09-10
+PH00183,Female,B+,Orthopedics,Dr. Torres,Discharged,Senior Citizen Discount,Private,53,136125.11,17,2023-03-01,2023-03-18
+PH00184,Male,B-,Pediatrics,Dr. Torres,Admitted,Cash,General,36,204953.44,32,2023-09-04,2023-10-06
+PH00185,Male,A+,Orthopedics,Dr. Garcia,Admitted,Senior Citizen Discount,Private,68,44576.19,22,2024-08-03,2024-08-25
+PH00186,Male,B-,Pediatrics,Dr. Torres,Discharged,PhilHealth,General,36,202342.2,13,2023-03-22,2023-04-04
+PH00187,Female,A+,Emergency,Dr. Santos,Discharged,Senior Citizen Discount,Pay Ward,52,173833.85,23,2023-03-29,2023-04-21
+PH00188,Male,B-,Pediatrics,Dr. Cruz,Admitted,Cash,Pay Ward,53,139855.96,29,2024-05-12,2024-06-10
+PH00189,Male,AB+,Emergency,Dr. Garcia,Admitted,Credit Card,ICU,82,175482.91,22,2023-03-12,2023-04-03
+PH00190,Female,A+,Dermatology,Dr. Cruz,Discharged,Senior Citizen Discount,General,50,104180.4,1,2024-06-29,2024-06-30
+PH00191,Male,A-,Neurology,Dr. Garcia,Admitted,HMO,Pay Ward,80,36322.6,29,2023-05-09,2023-06-07
+PH00192,Male,O-,Dermatology,Dr. Cruz,Discharged,PhilHealth,Semi-Private,41,167109.78,5,2023-05-12,2023-05-17
+PH00193,Male,AB-,Dermatology,Dr. Reyes,Admitted,PhilHealth,ICU,18,132118.73,35,2024-11-06,2024-12-11
+PH00194,Male,O-,Neurology,Dr. Cruz,Discharged,HMO,Private,22,160564.95,10,2024-05-01,2024-05-11
+PH00195,Male,O+,Pediatrics,Dr. Torres,Referred,HMO,ICU,66,85823.7,19,2024-07-16,2024-08-04
+PH00196,Female,O-,Pediatrics,Dr. Reyes,Discharged,Senior Citizen Discount,Semi-Private,21,226902.91,37,2023-06-19,2023-07-26
+PH00197,Female,B+,Emergency,Dr. Cruz,Discharged,HMO,General,44,147667.73,7,2023-09-29,2023-10-06
+PH00198,Female,AB+,Orthopedics,Dr. Garcia,Discharged,Credit Card,Private,47,23179.82,35,2024-06-24,2024-07-29
+PH00199,Male,B-,Emergency,Dr. Garcia,Discharged,Cash,Private,39,113551.39,13,2024-09-13,2024-09-26
+PH00200,Male,O+,Orthopedics,Dr. Dela Rosa,Discharged,HMO,General,29,189576.3,10,2024-03-09,2024-03-19
+PH00201,Male,B+,Dermatology,Dr. Garcia,Discharged,HMO,ICU,54,198945.37,2,2023-08-05,2023-08-07
+PH00202,Female,B+,Neurology,Dr. Bautista,Under Observation,Credit Card,Pay Ward,90,124660.07,6,2024-07-06,2024-07-12
+PH00203,Male,A+,Dermatology,Dr. Santos,Discharged,PhilHealth,ICU,85,223897.4,8,2023-07-25,2023-08-02
+PH00204,Male,O-,Cardiology,Dr. Garcia,Discharged,PhilHealth,Semi-Private,17,68381.77,36,2023-11-16,2023-12-22
+PH00205,Female,A-,Pediatrics,Dr. Reyes,Discharged,Senior Citizen Discount,Pay Ward,80,103828.48,25,2024-02-13,2024-03-09
+PH00206,Male,AB-,Orthopedics,Dr. Dela Rosa,Discharged,Credit Card,ICU,60,224852.03,44,2024-11-18,2025-01-01
+PH00207,Female,A-,Emergency,Dr. Garcia,Discharged,Cash,General,31,224271.67,40,2024-10-27,2024-12-06
+PH00208,Female,O+,Neurology,Dr. Bautista,Discharged,Cash,Semi-Private,73,172056.77,7,2024-01-18,2024-01-25
+PH00209,Female,AB+,Orthopedics,Dr. Torres,Discharged,Credit Card,Semi-Private,78,215027.18,23,2024-03-24,2024-04-16
+PH00210,Male,A-,Emergency,Dr. Reyes,Discharged,Cash,Semi-Private,49,24015.77,19,2024-06-13,2024-07-02
+PH00211,Male,B-,Pediatrics,Dr. Bautista,Discharged,PhilHealth,Pay Ward,2,216518.75,22,2024-04-07,2024-04-29
+PH00212,Male,A-,Dermatology,Dr. Torres,Admitted,Cash,Private,48,81513.74,13,2023-05-04,2023-05-17
+PH00213,Male,O+,Pediatrics,Dr. Lim,Discharged,Cash,Pay Ward,14,46226.22,21,2023-09-11,2023-10-02
+PH00214,Male,AB-,Oncology,Dr. Lim,Discharged,Credit Card,ICU,59,61363.72,1,2023-08-19,2023-08-20
+PH00215,Male,A-,Cardiology,Dr. Reyes,Referred,Credit Card,Private,58,105656.19,19,2023-03-07,2023-03-26
+PH00216,Male,B-,Oncology,Dr. Cruz,Discharged,Cash,ICU,58,64295.62,33,2023-12-13,2024-01-15
+PH00217,Female,A+,Neurology,Dr. Santos,Admitted,HMO,Private,51,81500.76,4,2023-01-22,2023-01-26
+PH00218,Male,AB+,Orthopedics,Dr. Dela Rosa,Discharged,Credit Card,Pay Ward,84,35474.66,42,2024-08-25,2024-10-06
+PH00219,Female,O+,Neurology,Dr. Santos,Under Observation,Senior Citizen Discount,Semi-Private,2,75451.84,3,2024-07-21,2024-07-24
+PH00220,Male,A+,Dermatology,Dr. Bautista,Under Observation,Senior Citizen Discount,General,41,143926.39,27,2023-08-24,2023-09-20
+PH00221,Male,A+,Emergency,Dr. Torres,Discharged,PhilHealth,Semi-Private,83,111579.72,41,2024-08-25,2024-10-05
+PH00222,Male,A+,Pediatrics,Dr. Santos,Deceased,Cash,Pay Ward,82,87986.25,35,2023-08-14,2023-09-18
+PH00223,Female,B+,Oncology,Dr. Torres,Discharged,HMO,Private,16,187120.13,28,2023-01-08,2023-02-05
+PH00224,Female,AB+,Oncology,Dr. Torres,Discharged,PhilHealth,Semi-Private,4,223590.47,6,2023-03-14,2023-03-20
+PH00225,Female,AB-,Dermatology,Dr. Bautista,Under Observation,Cash,Pay Ward,12,189683.73,6,2024-10-08,2024-10-14
+PH00226,Female,O-,Oncology,Dr. Bautista,Under Observation,Credit Card,ICU,29,84336.17,44,2023-03-02,2023-04-15
+PH00227,Male,AB+,Dermatology,Dr. Bautista,Discharged,Senior Citizen Discount,General,7,186621.66,23,2023-08-23,2023-09-15
+PH00228,Female,B+,Neurology,Dr. Santos,Discharged,HMO,Semi-Private,14,39691.09,33,2023-03-11,2023-04-13
+PH00229,Male,O-,Pediatrics,Dr. Lim,Discharged,Senior Citizen Discount,Private,12,34318.86,16,2023-02-02,2023-02-18
+PH00230,Male,AB+,Orthopedics,Dr. Bautista,Discharged,Credit Card,ICU,5,87715.51,24,2023-12-05,2023-12-29
+PH00231,Female,A+,Emergency,Dr. Dela Rosa,Under Observation,Cash,Pay Ward,81,202310.19,5,2023-03-14,2023-03-19
+PH00232,Female,O+,Orthopedics,Dr. Santos,Discharged,Credit Card,General,32,63094.37,41,2024-06-10,2024-07-21
+PH00233,Female,O-,Neurology,Dr. Bautista,Discharged,Credit Card,Private,74,17686.85,42,2023-09-01,2023-10-13
+PH00234,Female,B-,Emergency,Dr. Garcia,Discharged,Senior Citizen Discount,Pay Ward,43,34663.96,13,2023-10-13,2023-10-26
+PH00235,Female,B-,Oncology,Dr. Torres,Discharged,HMO,Pay Ward,81,214968.75,12,2024-11-16,2024-11-28
+PH00236,Female,A-,Cardiology,Dr. Dela Rosa,Discharged,Credit Card,Semi-Private,69,159178.25,5,2024-05-12,2024-05-17
+PH00237,Female,O-,Neurology,Dr. Bautista,Admitted,Senior Citizen Discount,Semi-Private,45,64793.89,37,2023-08-08,2023-09-14
+PH00238,Female,O+,Neurology,Dr. Reyes,Deceased,HMO,Private,9,139713.36,31,2024-07-06,2024-08-06
+PH00239,Male,AB-,Pediatrics,Dr. Torres,Under Observation,Cash,Pay Ward,49,132839.75,28,2023-05-16,2023-06-13
+PH00240,Female,B+,Orthopedics,Dr. Torres,Discharged,Cash,Semi-Private,33,164548.12,28,2024-08-07,2024-09-04
+PH00241,Female,A+,Neurology,Dr. Bautista,Referred,PhilHealth,General,18,59830.51,30,2024-08-13,2024-09-12
+PH00242,Male,A-,Neurology,Dr. Lim,Under Observation,Senior Citizen Discount,General,9,216371.94,18,2024-04-29,2024-05-17
+PH00243,Female,B-,Oncology,Dr. Cruz,Under Observation,HMO,Pay Ward,62,78723.4,44,2023-09-06,2023-10-20
+PH00244,Male,B+,Oncology,Dr. Lim,Discharged,Credit Card,Semi-Private,57,174144.65,27,2024-04-29,2024-05-26
+PH00245,Male,B+,Emergency,Dr. Bautista,Discharged,Cash,Private,29,5998.91,35,2024-02-21,2024-03-27
+PH00246,Female,A+,Dermatology,Dr. Torres,Discharged,HMO,Private,78,94418.97,26,2023-07-14,2023-08-09
+PH00247,Male,AB-,Dermatology,Dr. Dela Rosa,Discharged,Senior Citizen Discount,Private,25,89224.03,39,2023-04-07,2023-05-16
+PH00248,Male,AB-,Cardiology,Dr. Reyes,Discharged,PhilHealth,General,15,136784.14,18,2023-04-10,2023-04-28
+PH00249,Male,O-,Dermatology,Dr. Dela Rosa,Discharged,Cash,Semi-Private,6,20038.59,33,2024-11-05,2024-12-08
+PH00250,Male,B-,Pediatrics,Dr. Dela Rosa,Discharged,HMO,Semi-Private,42,197952.58,25,2024-03-17,2024-04-11
+PH00251,Female,AB-,Cardiology,Dr. Torres,Admitted,HMO,General,29,56009.64,31,2023-12-29,2024-01-29
+PH00252,Male,O+,Emergency,Dr. Lim,Discharged,HMO,Private,79,169905.38,37,2024-03-09,2024-04-15
+PH00253,Female,AB-,Oncology,Dr. Reyes,Discharged,Senior Citizen Discount,Private,93,201196.61,2,2024-02-25,2024-02-27
+PH00254,Male,B+,Dermatology,Dr. Santos,Referred,Senior Citizen Discount,Pay Ward,4,141345.49,33,2024-04-23,2024-05-26
+PH00255,Male,A+,Orthopedics,Dr. Garcia,Referred,Senior Citizen Discount,ICU,82,185739.04,39,2023-02-25,2023-04-05
+PH00256,Male,O+,Oncology,Dr. Torres,Under Observation,Credit Card,Semi-Private,57,166141.36,43,2024-11-20,2025-01-02
+PH00257,Male,O-,Pediatrics,Dr. Bautista,Deceased,HMO,Semi-Private,49,90171.39,43,2024-10-31,2024-12-13
+PH00258,Female,B-,Oncology,Dr. Santos,Discharged,Cash,Semi-Private,44,202596.92,32,2024-10-23,2024-11-24
+PH00259,Female,O-,Pediatrics,Dr. Garcia,Referred,Senior Citizen Discount,ICU,80,75085.94,18,2023-04-11,2023-04-29
+PH00260,Male,B+,Pediatrics,Dr. Bautista,Discharged,Senior Citizen Discount,Pay Ward,75,143660.8,17,2023-03-04,2023-03-21
+PH00261,Male,O+,Pediatrics,Dr. Dela Rosa,Discharged,HMO,ICU,14,186858.64,34,2024-02-17,2024-03-22
+PH00262,Female,O+,Emergency,Dr. Cruz,Discharged,Senior Citizen Discount,Private,3,95981.07,39,2023-12-14,2024-01-22
+PH00263,Male,O+,Pediatrics,Dr. Bautista,Discharged,Credit Card,Private,62,77086.37,7,2023-04-22,2023-04-29
+PH00264,Male,B+,Pediatrics,Dr. Reyes,Discharged,Credit Card,Semi-Private,64,115917.81,42,2023-09-12,2023-10-24
+PH00265,Male,B+,Orthopedics,Dr. Reyes,Admitted,Senior Citizen Discount,General,45,204854.95,35,2023-07-16,2023-08-20
+PH00266,Female,O-,Cardiology,Dr. Cruz,Under Observation,HMO,Semi-Private,82,232620.6,30,2023-07-14,2023-08-13
+PH00267,Female,A-,Neurology,Dr. Santos,Admitted,HMO,General,58,137180.69,12,2024-07-03,2024-07-15
+PH00268,Female,O-,Cardiology,Dr. Garcia,Discharged,HMO,ICU,20,166043.62,35,2024-04-04,2024-05-09
+PH00269,Male,B-,Pediatrics,Dr. Bautista,Under Observation,PhilHealth,Private,58,226011.86,11,2023-05-24,2023-06-04
+PH00270,Male,A+,Orthopedics,Dr. Reyes,Admitted,Senior Citizen Discount,General,89,26439.62,44,2024-03-08,2024-04-21
+PH00271,Female,O+,Oncology,Dr. Santos,Discharged,HMO,ICU,57,59555.49,4,2023-07-07,2023-07-11
+PH00272,Female,A-,Orthopedics,Dr. Cruz,Admitted,Credit Card,Private,77,177807.2,25,2023-10-13,2023-11-07
+PH00273,Female,A+,Pediatrics,Dr. Lim,Discharged,Cash,General,68,206288.63,32,2024-04-18,2024-05-20
+PH00274,Female,A-,Orthopedics,Dr. Torres,Discharged,Cash,Semi-Private,78,214543.2,20,2023-09-13,2023-10-03
+PH00275,Male,AB-,Dermatology,Dr. Lim,Referred,HMO,Semi-Private,92,104946.58,31,2023-03-19,2023-04-19
+PH00276,Female,AB-,Orthopedics,Dr. Lim,Discharged,Cash,Semi-Private,52,24156.3,4,2024-03-29,2024-04-02
+PH00277,Male,AB+,Pediatrics,Dr. Reyes,Discharged,Cash,ICU,37,110569.81,38,2024-07-17,2024-08-24
+PH00278,Female,AB-,Emergency,Dr. Dela Rosa,Referred,PhilHealth,Semi-Private,8,59222.18,1,2023-04-11,2023-04-12
+PH00279,Male,O-,Dermatology,Dr. Dela Rosa,Admitted,Credit Card,Pay Ward,44,74216.72,3,2023-02-21,2023-02-24
+PH00280,Female,AB-,Orthopedics,Dr. Cruz,Discharged,Credit Card,Private,5,193522.35,37,2024-10-29,2024-12-05
+PH00281,Female,B+,Neurology,Dr. Bautista,Discharged,PhilHealth,ICU,69,20730.72,22,2024-07-07,2024-07-29
+PH00282,Female,O+,Neurology,Dr. Dela Rosa,Discharged,PhilHealth,Semi-Private,31,207240.14,17,2023-01-16,2023-02-02
+PH00283,Female,O-,Orthopedics,Dr. Lim,Admitted,Cash,Private,45,108061.93,14,2023-04-06,2023-04-20
+PH00284,Male,A+,Emergency,Dr. Dela Rosa,Discharged,Senior Citizen Discount,General,9,149823.85,41,2023-08-31,2023-10-11
+PH00285,Female,AB+,Oncology,Dr. Lim,Discharged,Cash,Semi-Private,32,24233.75,35,2023-06-20,2023-07-25
+PH00286,Male,AB+,Pediatrics,Dr. Garcia,Referred,PhilHealth,Private,33,85665.05,13,2024-02-21,2024-03-05
+PH00287,Male,AB+,Neurology,Dr. Reyes,Discharged,Credit Card,Pay Ward,67,24245.83,35,2024-05-12,2024-06-16
+PH00288,Male,A+,Oncology,Dr. Reyes,Discharged,Cash,General,30,240462.84,43,2024-05-07,2024-06-19
+PH00289,Male,A+,Orthopedics,Dr. Bautista,Discharged,Senior Citizen Discount,Pay Ward,76,202200.89,2,2023-08-07,2023-08-09
+PH00290,Female,A+,Oncology,Dr. Dela Rosa,Admitted,Cash,Private,29,115988.92,13,2024-02-15,2024-02-28
+PH00291,Male,A+,Dermatology,Dr. Dela Rosa,Discharged,HMO,Pay Ward,3,57453.43,16,2023-03-02,2023-03-18
+PH00292,Male,AB+,Cardiology,Dr. Torres,Discharged,Cash,Private,90,233496.87,18,2023-06-18,2023-07-06
+PH00293,Male,AB+,Neurology,Dr. Santos,Under Observation,PhilHealth,Private,57,87459.96,7,2024-01-24,2024-01-31
+PH00294,Female,A-,Orthopedics,Dr. Garcia,Discharged,Credit Card,Pay Ward,30,41924.14,36,2023-01-03,2023-02-08
+PH00295,Female,O-,Pediatrics,Dr. Reyes,Discharged,Credit Card,Private,9,141664.77,41,2024-02-04,2024-03-16
+PH00296,Female,O+,Emergency,Dr. Garcia,Discharged,PhilHealth,Semi-Private,26,236055.98,30,2023-09-29,2023-10-29
+PH00297,Female,AB-,Dermatology,Dr. Reyes,Discharged,HMO,Private,2,2949.91,42,2024-04-10,2024-05-22
+PH00298,Male,AB-,Orthopedics,Dr. Garcia,Discharged,PhilHealth,ICU,62,61054.96,41,2023-10-20,2023-11-30
+PH00299,Male,B+,Pediatrics,Dr. Cruz,Discharged,Cash,Private,3,234735.01,7,2024-03-09,2024-03-16
+PH00300,Female,AB+,Emergency,Dr. Lim,Discharged,PhilHealth,ICU,46,44429.32,15,2024-07-23,2024-08-07
+PH00301,Male,B+,Emergency,Dr. Reyes,Discharged,PhilHealth,Private,68,30084.38,40,2024-11-08,2024-12-18
+PH00302,Male,O-,Orthopedics,Dr. Garcia,Under Observation,HMO,Private,25,143406.43,19,2024-05-13,2024-06-01
+PH00303,Male,O-,Dermatology,Dr. Dela Rosa,Deceased,Cash,Pay Ward,51,215737.27,43,2023-06-08,2023-07-21
+PH00304,Female,B+,Oncology,Dr. Santos,Under Observation,Senior Citizen Discount,Semi-Private,13,120323.23,37,2023-07-14,2023-08-20
+PH00305,Female,AB+,Oncology,Dr. Cruz,Under Observation,Senior Citizen Discount,Semi-Private,44,248651.94,2,2023-10-31,2023-11-02
+PH00306,Male,B+,Emergency,Dr. Cruz,Discharged,Credit Card,General,35,170434.58,42,2023-08-11,2023-09-22
+PH00307,Female,AB-,Oncology,Dr. Santos,Referred,PhilHealth,Pay Ward,55,20370.58,13,2023-03-01,2023-03-14
+PH00308,Female,A-,Cardiology,Dr. Garcia,Discharged,Credit Card,Pay Ward,87,248222.37,40,2024-08-16,2024-09-25
+PH00309,Female,AB-,Emergency,Dr. Dela Rosa,Referred,HMO,Semi-Private,9,103157.77,41,2024-07-09,2024-08-19
+PH00310,Female,B-,Emergency,Dr. Bautista,Deceased,Senior Citizen Discount,Pay Ward,2,73275.83,43,2023-03-04,2023-04-16
+PH00311,Female,AB+,Pediatrics,Dr. Santos,Admitted,PhilHealth,Semi-Private,61,140354.04,43,2023-11-18,2023-12-31
+PH00312,Male,AB+,Oncology,Dr. Garcia,Deceased,HMO,Pay Ward,41,77468.28,31,2023-02-28,2023-03-31
+PH00313,Female,O+,Dermatology,Dr. Santos,Admitted,HMO,Private,44,23441.46,16,2023-02-21,2023-03-09
+PH00314,Male,A+,Emergency,Dr. Santos,Discharged,PhilHealth,Semi-Private,64,2354.23,42,2024-08-21,2024-10-02
+PH00315,Male,B-,Dermatology,Dr. Reyes,Discharged,HMO,Semi-Private,31,113496.67,44,2024-05-03,2024-06-16
+PH00316,Female,O-,Cardiology,Dr. Garcia,Admitted,PhilHealth,ICU,47,209542.13,6,2024-05-29,2024-06-04
+PH00317,Male,AB+,Pediatrics,Dr. Bautista,Discharged,PhilHealth,Pay Ward,2,143934.17,28,2024-06-27,2024-07-25
+PH00318,Male,B+,Orthopedics,Dr. Lim,Admitted,Cash,Pay Ward,82,249803.41,32,2023-06-11,2023-07-13
+PH00319,Male,B-,Dermatology,Dr. Reyes,Deceased,Credit Card,Semi-Private,77,73137.97,44,2023-02-28,2023-04-13
+PH00320,Female,O+,Emergency,Dr. Santos,Discharged,HMO,Private,69,71552.86,10,2024-06-04,2024-06-14
+PH00321,Female,O-,Cardiology,Dr. Lim,Under Observation,HMO,Private,58,41617.87,18,2023-03-24,2023-04-11
+PH00322,Male,A+,Neurology,Dr. Torres,Referred,Cash,Private,44,42687.77,4,2023-07-10,2023-07-14
+PH00323,Female,A+,Cardiology,Dr. Lim,Referred,Cash,Pay Ward,74,72726.28,9,2023-03-12,2023-03-21
+PH00324,Female,O+,Cardiology,Dr. Santos,Referred,Cash,ICU,56,198624.33,7,2024-09-01,2024-09-08
+PH00325,Female,O+,Pediatrics,Dr. Santos,Discharged,Senior Citizen Discount,Semi-Private,43,226627.68,8,2023-03-11,2023-03-19
+PH00326,Female,B+,Orthopedics,Dr. Dela Rosa,Deceased,Senior Citizen Discount,General,89,243821.62,43,2024-11-22,2025-01-04
+PH00327,Male,AB+,Neurology,Dr. Garcia,Under Observation,Senior Citizen Discount,ICU,34,59607.83,7,2023-08-29,2023-09-05
+PH00328,Male,A+,Oncology,Dr. Garcia,Discharged,PhilHealth,General,30,220561.79,41,2024-02-18,2024-03-30
+PH00329,Female,O-,Oncology,Dr. Reyes,Discharged,HMO,ICU,71,83407.26,40,2023-05-03,2023-06-12
+PH00330,Female,B-,Dermatology,Dr. Bautista,Admitted,Credit Card,Private,70,29984.46,3,2024-08-06,2024-08-09
+PH00331,Male,O-,Cardiology,Dr. Reyes,Discharged,PhilHealth,Pay Ward,55,217766.18,17,2023-09-10,2023-09-27
+PH00332,Male,A-,Pediatrics,Dr. Cruz,Admitted,HMO,General,67,159754.2,2,2024-08-15,2024-08-17
+PH00333,Female,A-,Pediatrics,Dr. Santos,Admitted,HMO,ICU,13,42853.26,15,2024-08-31,2024-09-15
+PH00334,Male,O+,Oncology,Dr. Lim,Discharged,Cash,Pay Ward,3,108598.15,29,2023-02-10,2023-03-11
+PH00335,Female,B+,Dermatology,Dr. Torres,Admitted,Cash,General,26,73239.91,22,2024-09-26,2024-10-18
+PH00336,Female,A-,Dermatology,Dr. Santos,Under Observation,PhilHealth,Semi-Private,57,184725.05,4,2023-03-25,2023-03-29
+PH00337,Male,A+,Dermatology,Dr. Santos,Discharged,Cash,ICU,24,114447.23,6,2024-03-05,2024-03-11
+PH00338,Male,O-,Neurology,Dr. Reyes,Discharged,HMO,Semi-Private,53,247341.43,38,2024-11-04,2024-12-12
+PH00339,Female,O-,Orthopedics,Dr. Torres,Discharged,Cash,Private,70,15576.76,26,2024-08-20,2024-09-15
+PH00340,Female,O+,Neurology,Dr. Torres,Discharged,Senior Citizen Discount,Semi-Private,43,90043.79,11,2024-08-01,2024-08-12
+PH00341,Male,AB+,Emergency,Dr. Torres,Referred,Cash,Semi-Private,60,121511.24,26,2024-06-19,2024-07-15
+PH00342,Female,AB+,Emergency,Dr. Reyes,Discharged,HMO,ICU,58,126777.12,17,2023-11-20,2023-12-07
+PH00343,Male,B-,Orthopedics,Dr. Santos,Admitted,PhilHealth,Private,49,80352.08,24,2023-09-25,2023-10-19
+PH00344,Female,O+,Oncology,Dr. Reyes,Discharged,Credit Card,Semi-Private,42,182851.58,28,2023-07-29,2023-08-26
+PH00345,Male,AB-,Orthopedics,Dr. Garcia,Discharged,Cash,Pay Ward,76,218937.27,35,2024-11-16,2024-12-21
+PH00346,Male,B-,Pediatrics,Dr. Garcia,Under Observation,HMO,General,66,234802.39,31,2023-11-18,2023-12-19
+PH00347,Male,AB-,Emergency,Dr. Reyes,Admitted,Credit Card,Semi-Private,11,201663.16,13,2023-09-02,2023-09-15
+PH00348,Female,AB+,Cardiology,Dr. Torres,Discharged,Credit Card,Private,90,212943.89,35,2023-09-29,2023-11-03
+PH00349,Female,O+,Cardiology,Dr. Dela Rosa,Discharged,Senior Citizen Discount,Semi-Private,18,138535.23,16,2024-02-10,2024-02-26
+PH00350,Male,AB-,Oncology,Dr. Santos,Discharged,Credit Card,General,85,206820.28,15,2023-05-15,2023-05-30
+PH00351,Female,O+,Pediatrics,Dr. Reyes,Discharged,HMO,Private,52,77268.97,43,2024-11-18,2024-12-31
+PH00352,Male,O+,Neurology,Dr. Reyes,Admitted,HMO,ICU,46,100822.73,18,2024-10-22,2024-11-09
+PH00353,Male,AB+,Pediatrics,Dr. Reyes,Discharged,Cash,Private,44,80594.43,37,2023-11-04,2023-12-11
+PH00354,Female,B-,Cardiology,Dr. Dela Rosa,Discharged,Cash,ICU,22,117912.06,41,2024-04-13,2024-05-24
+PH00355,Female,B-,Cardiology,Dr. Dela Rosa,Discharged,Cash,Private,53,72823.74,27,2023-11-20,2023-12-17
+PH00356,Male,O+,Emergency,Dr. Cruz,Referred,Credit Card,General,59,240479.64,35,2023-03-16,2023-04-20
+PH00357,Female,A-,Pediatrics,Dr. Garcia,Deceased,Credit Card,General,94,79585.47,35,2023-01-10,2023-02-14
+PH00358,Female,B+,Pediatrics,Dr. Lim,Discharged,Senior Citizen Discount,Private,30,26315.05,28,2024-04-14,2024-05-12
+PH00359,Male,AB+,Cardiology,Dr. Torres,Under Observation,Cash,Semi-Private,8,132650.66,39,2024-09-28,2024-11-06
+PH00360,Male,B+,Neurology,Dr. Bautista,Discharged,PhilHealth,General,57,16160.57,38,2024-07-30,2024-09-06
+PH00361,Female,B+,Oncology,Dr. Dela Rosa,Discharged,Senior Citizen Discount,ICU,73,29414.71,9,2023-04-13,2023-04-22
+PH00362,Male,B-,Dermatology,Dr. Lim,Under Observation,PhilHealth,ICU,20,56408.57,12,2023-03-17,2023-03-29
+PH00363,Male,B-,Oncology,Dr. Dela Rosa,Referred,Credit Card,Pay Ward,25,117158.86,15,2024-07-04,2024-07-19
+PH00364,Female,A-,Pediatrics,Dr. Torres,Referred,Senior Citizen Discount,ICU,19,109446.23,21,2023-08-07,2023-08-28
+PH00365,Male,B+,Oncology,Dr. Bautista,Admitted,Senior Citizen Discount,Pay Ward,5,200323.58,35,2024-06-02,2024-07-07
+PH00366,Male,B+,Cardiology,Dr. Cruz,Discharged,HMO,Private,75,185389.71,42,2023-09-29,2023-11-10
+PH00367,Female,O+,Cardiology,Dr. Reyes,Under Observation,Credit Card,Private,79,107726.94,33,2023-05-16,2023-06-18
+PH00368,Female,B-,Pediatrics,Dr. Cruz,Discharged,Credit Card,Private,72,84758.64,19,2023-12-24,2024-01-12
+PH00369,Male,B+,Pediatrics,Dr. Dela Rosa,Admitted,Senior Citizen Discount,Semi-Private,83,80484.26,23,2023-03-12,2023-04-04
+PH00370,Male,O-,Dermatology,Dr. Cruz,Discharged,Credit Card,Semi-Private,87,193950.78,13,2023-09-08,2023-09-21
+PH00371,Female,A-,Dermatology,Dr. Lim,Admitted,Senior Citizen Discount,Pay Ward,27,14913.96,44,2024-01-14,2024-02-27
+PH00372,Female,AB-,Emergency,Dr. Santos,Discharged,HMO,ICU,40,5179.77,1,2023-10-19,2023-10-20
+PH00373,Female,O-,Pediatrics,Dr. Dela Rosa,Discharged,Senior Citizen Discount,ICU,26,199295.01,29,2023-06-11,2023-07-10
+PH00374,Female,O-,Neurology,Dr. Dela Rosa,Referred,Credit Card,Private,27,120332.3,24,2024-03-24,2024-04-17
+PH00375,Male,AB-,Oncology,Dr. Lim,Discharged,Credit Card,General,62,34458.52,16,2024-07-10,2024-07-26
+PH00376,Female,AB+,Pediatrics,Dr. Garcia,Discharged,Senior Citizen Discount,Semi-Private,83,60420.35,25,2023-11-06,2023-12-01
+PH00377,Female,AB+,Orthopedics,Dr. Bautista,Discharged,Senior Citizen Discount,Semi-Private,50,233260.98,23,2024-09-18,2024-10-11
+PH00378,Male,A-,Emergency,Dr. Reyes,Discharged,Senior Citizen Discount,Private,42,215156.74,28,2024-10-31,2024-11-28
+PH00379,Female,O-,Orthopedics,Dr. Lim,Discharged,Cash,Semi-Private,29,178026.69,16,2024-06-25,2024-07-11
+PH00380,Male,B+,Cardiology,Dr. Bautista,Discharged,Credit Card,Private,39,121591.86,43,2023-01-09,2023-02-21
+PH00381,Female,B-,Dermatology,Dr. Torres,Under Observation,Credit Card,Pay Ward,60,131040.26,38,2024-11-14,2024-12-22
+PH00382,Female,A-,Oncology,Dr. Bautista,Discharged,Cash,ICU,41,243860.64,11,2024-07-21,2024-08-01
+PH00383,Female,O+,Pediatrics,Dr. Torres,Referred,Senior Citizen Discount,General,33,241511.07,3,2023-11-03,2023-11-06
+PH00384,Male,AB-,Orthopedics,Dr. Lim,Admitted,HMO,ICU,83,55386.72,15,2024-11-10,2024-11-25
+PH00385,Male,O-,Oncology,Dr. Dela Rosa,Discharged,Senior Citizen Discount,ICU,83,203153.93,1,2023-04-17,2023-04-18
+PH00386,Female,A-,Cardiology,Dr. Dela Rosa,Admitted,Senior Citizen Discount,Pay Ward,16,50916.18,7,2023-05-18,2023-05-25
+PH00387,Male,A+,Dermatology,Dr. Garcia,Discharged,Cash,Semi-Private,23,54957.29,1,2023-09-28,2023-09-29
+PH00388,Male,A+,Neurology,Dr. Lim,Under Observation,Credit Card,General,7,169671.07,32,2023-04-29,2023-05-31
+PH00389,Male,AB+,Emergency,Dr. Torres,Discharged,Senior Citizen Discount,Semi-Private,26,102440.27,9,2023-04-20,2023-04-29
+PH00390,Male,AB-,Oncology,Dr. Bautista,Discharged,Credit Card,ICU,12,233023.01,29,2024-07-20,2024-08-18
+PH00391,Male,B-,Oncology,Dr. Bautista,Referred,PhilHealth,Private,72,24074.41,26,2023-06-09,2023-07-05
+PH00392,Male,B+,Neurology,Dr. Torres,Referred,Credit Card,ICU,5,128858.36,23,2023-10-06,2023-10-29
+PH00393,Female,B-,Oncology,Dr. Cruz,Referred,HMO,Semi-Private,92,229793.34,43,2023-10-16,2023-11-28
+PH00394,Female,B-,Cardiology,Dr. Garcia,Discharged,HMO,ICU,69,226220.19,29,2024-09-11,2024-10-10
+PH00395,Male,B-,Cardiology,Dr. Santos,Under Observation,Senior Citizen Discount,Private,49,40819.24,38,2023-08-04,2023-09-11
+PH00396,Female,AB-,Neurology,Dr. Dela Rosa,Discharged,Credit Card,Pay Ward,26,92926.15,33,2023-12-18,2024-01-20
+PH00397,Female,B-,Emergency,Dr. Reyes,Discharged,Senior Citizen Discount,Semi-Private,5,155542.11,7,2023-07-28,2023-08-04
+PH00398,Female,O+,Pediatrics,Dr. Bautista,Discharged,Cash,ICU,22,41529.93,12,2024-10-11,2024-10-23
+PH00399,Female,AB-,Orthopedics,Dr. Reyes,Admitted,HMO,Semi-Private,79,242069.5,31,2023-09-28,2023-10-29
+PH00400,Male,O+,Pediatrics,Dr. Santos,Discharged,Senior Citizen Discount,Pay Ward,13,228857.83,32,2024-06-01,2024-07-03
+PH00401,Female,AB-,Oncology,Dr. Lim,Discharged,Cash,ICU,28,43403.64,20,2024-05-15,2024-06-04
+PH00402,Female,AB+,Orthopedics,Dr. Reyes,Under Observation,Senior Citizen Discount,ICU,33,32046.55,17,2023-09-15,2023-10-02
+PH00403,Male,A-,Neurology,Dr. Santos,Discharged,Credit Card,Semi-Private,23,23181.3,36,2023-02-22,2023-03-30
+PH00404,Male,A+,Neurology,Dr. Dela Rosa,Discharged,Credit Card,Semi-Private,18,227542.03,3,2023-04-05,2023-04-08
+PH00405,Female,B-,Emergency,Dr. Torres,Discharged,Credit Card,Private,30,50018.7,1,2024-10-11,2024-10-12
+PH00406,Female,AB+,Orthopedics,Dr. Cruz,Referred,Credit Card,Pay Ward,26,105238.66,27,2024-03-09,2024-04-05
+PH00407,Female,A-,Cardiology,Dr. Dela Rosa,Discharged,PhilHealth,Private,16,113315.14,40,2023-10-11,2023-11-20
+PH00408,Female,A+,Orthopedics,Dr. Bautista,Discharged,Cash,ICU,77,150554.74,33,2023-02-15,2023-03-20
+PH00409,Female,O-,Oncology,Dr. Santos,Under Observation,Cash,Semi-Private,39,19790.37,20,2023-01-04,2023-01-24
+PH00410,Female,B+,Cardiology,Dr. Reyes,Under Observation,Credit Card,ICU,33,58236.14,14,2023-12-08,2023-12-22
+PH00411,Male,O+,Dermatology,Dr. Bautista,Discharged,PhilHealth,ICU,26,233009.62,36,2023-05-14,2023-06-19
+PH00412,Female,O-,Dermatology,Dr. Cruz,Admitted,Credit Card,General,48,227285.71,5,2024-10-14,2024-10-19
+PH00413,Female,AB-,Dermatology,Dr. Torres,Under Observation,PhilHealth,General,65,195760.08,23,2023-09-26,2023-10-19
+PH00414,Male,A+,Neurology,Dr. Lim,Admitted,Credit Card,ICU,38,6811.51,15,2023-06-15,2023-06-30
+PH00415,Male,O-,Orthopedics,Dr. Bautista,Discharged,HMO,Semi-Private,2,83097.68,6,2024-03-28,2024-04-03
+PH00416,Male,B+,Dermatology,Dr. Lim,Referred,HMO,ICU,6,157733.77,33,2024-07-18,2024-08-20
+PH00417,Male,AB+,Pediatrics,Dr. Santos,Discharged,Senior Citizen Discount,General,46,70247.17,19,2024-03-13,2024-04-01
+PH00418,Female,A+,Emergency,Dr. Cruz,Discharged,Credit Card,Semi-Private,50,227577.5,13,2024-07-28,2024-08-10
+PH00419,Female,O-,Pediatrics,Dr. Reyes,Discharged,Cash,ICU,38,159204.59,29,2023-01-10,2023-02-08
+PH00420,Female,O+,Dermatology,Dr. Cruz,Discharged,Senior Citizen Discount,Pay Ward,88,19832.87,6,2023-04-25,2023-05-01
+PH00421,Female,O+,Emergency,Dr. Cruz,Discharged,HMO,Pay Ward,18,227433.39,15,2023-03-19,2023-04-03
+PH00422,Female,A-,Oncology,Dr. Garcia,Under Observation,Credit Card,ICU,27,239526.13,16,2023-06-02,2023-06-18
+PH00423,Female,O-,Pediatrics,Dr. Cruz,Discharged,Senior Citizen Discount,Semi-Private,41,21272.68,24,2024-07-12,2024-08-05
+PH00424,Male,B-,Orthopedics,Dr. Cruz,Discharged,Credit Card,ICU,72,134025.34,23,2023-02-06,2023-03-01
+PH00425,Female,O-,Orthopedics,Dr. Dela Rosa,Discharged,HMO,ICU,92,77234.34,10,2024-01-14,2024-01-24
+PH00426,Male,AB+,Pediatrics,Dr. Bautista,Discharged,Senior Citizen Discount,General,74,99424.09,41,2024-08-19,2024-09-29
+PH00427,Male,A+,Dermatology,Dr. Reyes,Deceased,HMO,Pay Ward,17,46553.5,41,2024-07-19,2024-08-29
+PH00428,Female,A+,Orthopedics,Dr. Dela Rosa,Discharged,PhilHealth,General,62,145361.88,17,2023-06-01,2023-06-18
+PH00429,Male,AB+,Oncology,Dr. Dela Rosa,Discharged,HMO,General,29,239578.88,44,2024-03-16,2024-04-29
+PH00430,Female,O-,Cardiology,Dr. Bautista,Discharged,Credit Card,ICU,58,126762.0,30,2023-05-11,2023-06-10
+PH00431,Male,AB+,Dermatology,Dr. Bautista,Discharged,Cash,General,70,22562.82,44,2023-02-12,2023-03-28
+PH00432,Female,B+,Oncology,Dr. Santos,Discharged,HMO,Pay Ward,78,155760.33,10,2023-11-12,2023-11-22
+PH00433,Male,AB-,Emergency,Dr. Bautista,Admitted,Cash,General,22,86375.3,19,2024-01-09,2024-01-28
+PH00434,Female,AB+,Oncology,Dr. Garcia,Referred,PhilHealth,Pay Ward,6,214269.45,29,2023-02-10,2023-03-11
+PH00435,Female,O+,Dermatology,Dr. Garcia,Discharged,Senior Citizen Discount,General,26,109800.18,2,2024-01-02,2024-01-04
+PH00436,Female,AB+,Emergency,Dr. Dela Rosa,Admitted,Senior Citizen Discount,Pay Ward,39,49824.22,36,2023-08-04,2023-09-09
+PH00437,Female,A+,Dermatology,Dr. Lim,Admitted,Cash,General,12,49394.19,19,2024-11-29,2024-12-18
+PH00438,Female,O+,Orthopedics,Dr. Santos,Under Observation,Senior Citizen Discount,General,14,192653.52,7,2023-09-13,2023-09-20
+PH00439,Male,A+,Cardiology,Dr. Lim,Discharged,HMO,Semi-Private,22,67865.72,26,2024-11-13,2024-12-09
+PH00440,Male,A-,Dermatology,Dr. Lim,Discharged,Cash,Pay Ward,51,192273.88,15,2023-04-16,2023-05-01
+PH00441,Male,B-,Dermatology,Dr. Dela Rosa,Discharged,Credit Card,Pay Ward,23,53060.05,38,2023-12-29,2024-02-05
+PH00442,Female,A+,Orthopedics,Dr. Torres,Admitted,HMO,Pay Ward,48,81778.22,3,2024-07-27,2024-07-30
+PH00443,Male,O+,Neurology,Dr. Dela Rosa,Under Observation,HMO,Private,71,117440.77,38,2024-02-21,2024-03-30
+PH00444,Female,A-,Orthopedics,Dr. Reyes,Discharged,HMO,General,50,235912.57,16,2024-09-27,2024-10-13
+PH00445,Female,A+,Emergency,Dr. Reyes,Discharged,Credit Card,Pay Ward,89,233069.39,2,2023-06-08,2023-06-10
+PH00446,Male,B+,Orthopedics,Dr. Bautista,Referred,PhilHealth,Private,13,53304.23,31,2023-08-31,2023-10-01
+PH00447,Male,AB+,Orthopedics,Dr. Bautista,Under Observation,Senior Citizen Discount,Semi-Private,85,90838.32,28,2023-06-16,2023-07-14
+PH00448,Female,B-,Cardiology,Dr. Torres,Deceased,Cash,Pay Ward,10,39051.05,7,2023-07-01,2023-07-08
+PH00449,Male,A+,Orthopedics,Dr. Bautista,Under Observation,PhilHealth,Pay Ward,55,128476.3,30,2024-02-27,2024-03-28
+PH00450,Female,A-,Dermatology,Dr. Reyes,Discharged,Cash,Private,9,116224.47,43,2023-01-26,2023-03-10
+PH00451,Female,B+,Cardiology,Dr. Lim,Admitted,Senior Citizen Discount,General,79,225388.52,7,2023-07-03,2023-07-10
+PH00452,Female,O-,Pediatrics,Dr. Dela Rosa,Admitted,Credit Card,Semi-Private,52,232641.33,36,2023-12-07,2024-01-12
+PH00453,Female,A-,Neurology,Dr. Cruz,Discharged,HMO,Pay Ward,2,97124.71,29,2024-02-26,2024-03-26
+PH00454,Female,AB+,Cardiology,Dr. Garcia,Discharged,HMO,General,25,123951.01,24,2024-11-16,2024-12-10
+PH00455,Male,A-,Emergency,Dr. Cruz,Admitted,Credit Card,Semi-Private,13,224266.59,39,2023-09-12,2023-10-21
+PH00456,Male,B+,Pediatrics,Dr. Cruz,Discharged,PhilHealth,ICU,51,202063.54,4,2023-10-01,2023-10-05
+PH00457,Female,A-,Cardiology,Dr. Reyes,Under Observation,PhilHealth,ICU,58,2906.77,29,2023-06-13,2023-07-12
+PH00458,Female,B+,Cardiology,Dr. Cruz,Admitted,Cash,Semi-Private,34,81374.77,44,2023-04-21,2023-06-04
+PH00459,Male,A+,Neurology,Dr. Dela Rosa,Referred,Credit Card,Private,35,106600.01,5,2024-01-27,2024-02-01
+PH00460,Male,AB-,Dermatology,Dr. Torres,Discharged,PhilHealth,Semi-Private,3,58969.64,29,2023-02-09,2023-03-10
+PH00461,Female,B+,Emergency,Dr. Santos,Discharged,Credit Card,Semi-Private,59,51493.76,30,2024-04-26,2024-05-26
+PH00462,Male,B+,Oncology,Dr. Bautista,Admitted,Senior Citizen Discount,Private,70,11370.56,29,2023-08-16,2023-09-14
+PH00463,Female,B-,Oncology,Dr. Santos,Discharged,HMO,Private,48,161555.69,26,2023-07-24,2023-08-19
+PH00464,Male,B+,Cardiology,Dr. Lim,Admitted,HMO,General,64,67102.55,19,2024-04-16,2024-05-05
+PH00465,Female,B+,Orthopedics,Dr. Dela Rosa,Under Observation,HMO,General,19,14982.1,26,2023-12-25,2024-01-20
+PH00466,Male,O-,Emergency,Dr. Dela Rosa,Discharged,Credit Card,Private,67,59282.87,37,2023-11-09,2023-12-16
+PH00467,Female,AB-,Pediatrics,Dr. Garcia,Discharged,Credit Card,ICU,82,200874.66,27,2023-08-22,2023-09-18
+PH00468,Male,A+,Orthopedics,Dr. Dela Rosa,Discharged,Cash,ICU,73,213169.32,30,2023-08-17,2023-09-16
+PH00469,Male,AB+,Orthopedics,Dr. Bautista,Discharged,HMO,Semi-Private,76,121800.43,30,2023-01-25,2023-02-24
+PH00470,Female,B-,Emergency,Dr. Dela Rosa,Referred,Cash,Pay Ward,5,105185.53,3,2024-11-06,2024-11-09
+PH00471,Male,O-,Dermatology,Dr. Cruz,Under Observation,HMO,Semi-Private,67,244507.72,43,2023-07-17,2023-08-29
+PH00472,Female,O+,Cardiology,Dr. Garcia,Admitted,Cash,Semi-Private,11,51740.04,7,2024-02-13,2024-02-20
+PH00473,Male,AB-,Cardiology,Dr. Bautista,Admitted,Cash,Pay Ward,94,55409.1,9,2023-12-03,2023-12-12
+PH00474,Female,A+,Cardiology,Dr. Torres,Discharged,Senior Citizen Discount,Private,68,74383.06,41,2023-10-13,2023-11-23
+PH00475,Male,A+,Cardiology,Dr. Torres,Referred,Cash,ICU,69,44843.81,42,2023-03-13,2023-04-24
+PH00476,Female,O+,Oncology,Dr. Torres,Admitted,Credit Card,Semi-Private,1,96082.67,13,2023-10-13,2023-10-26
+PH00477,Male,AB+,Cardiology,Dr. Torres,Admitted,Cash,Pay Ward,91,227886.89,15,2023-12-26,2024-01-10
+PH00478,Female,B+,Oncology,Dr. Cruz,Under Observation,HMO,General,92,154606.26,5,2024-10-18,2024-10-23
+PH00479,Male,O-,Oncology,Dr. Dela Rosa,Discharged,Cash,Semi-Private,63,104162.74,29,2024-06-05,2024-07-04
+PH00480,Female,A-,Dermatology,Dr. Santos,Under Observation,PhilHealth,ICU,29,233733.88,35,2024-02-14,2024-03-20
+PH00481,Female,B-,Cardiology,Dr. Bautista,Discharged,HMO,Private,82,14019.13,27,2024-11-26,2024-12-23
+PH00482,Female,A-,Neurology,Dr. Cruz,Discharged,PhilHealth,Semi-Private,12,54148.49,27,2024-07-03,2024-07-30
+PH00483,Male,O+,Pediatrics,Dr. Torres,Discharged,HMO,Semi-Private,77,142340.37,8,2023-12-06,2023-12-14
+PH00484,Female,A+,Orthopedics,Dr. Lim,Deceased,Credit Card,Pay Ward,41,154657.05,32,2023-01-29,2023-03-02
+PH00485,Male,AB+,Oncology,Dr. Dela Rosa,Under Observation,Credit Card,General,2,11810.26,20,2023-04-29,2023-05-19
+PH00486,Female,A+,Emergency,Dr. Santos,Admitted,Credit Card,General,37,101953.61,10,2023-09-25,2023-10-05
+PH00487,Male,B-,Emergency,Dr. Lim,Admitted,PhilHealth,Private,45,162990.18,13,2023-07-02,2023-07-15
+PH00488,Female,A+,Pediatrics,Dr. Garcia,Admitted,Senior Citizen Discount,ICU,80,175121.5,29,2024-08-17,2024-09-15
+PH00489,Male,A+,Emergency,Dr. Lim,Referred,HMO,Private,48,160258.7,35,2023-09-29,2023-11-03
+PH00490,Male,B-,Neurology,Dr. Garcia,Discharged,Credit Card,Semi-Private,24,81499.68,8,2023-02-09,2023-02-17
+PH00491,Female,O-,Emergency,Dr. Garcia,Discharged,HMO,Semi-Private,22,25192.99,29,2023-04-22,2023-05-21
+PH00492,Male,O-,Orthopedics,Dr. Torres,Discharged,PhilHealth,General,11,107923.89,31,2024-09-02,2024-10-03
+PH00493,Male,B-,Orthopedics,Dr. Garcia,Under Observation,Senior Citizen Discount,ICU,58,33931.1,41,2024-03-20,2024-04-30
+PH00494,Female,AB+,Oncology,Dr. Reyes,Admitted,PhilHealth,Pay Ward,46,237010.67,30,2023-12-20,2024-01-19
+PH00495,Male,O+,Cardiology,Dr. Bautista,Discharged,HMO,ICU,29,119842.37,22,2023-11-18,2023-12-10
+PH00496,Male,AB-,Dermatology,Dr. Bautista,Discharged,Senior Citizen Discount,Semi-Private,35,80680.28,21,2024-03-22,2024-04-12
+PH00497,Male,A+,Neurology,Dr. Torres,Under Observation,Senior Citizen Discount,Pay Ward,15,192043.41,12,2024-09-12,2024-09-24
+PH00498,Female,AB+,Oncology,Dr. Reyes,Discharged,PhilHealth,ICU,60,125491.25,11,2024-06-07,2024-06-18
+PH00499,Male,A+,Neurology,Dr. Lim,Admitted,Credit Card,ICU,42,78888.44,2,2023-04-29,2023-05-01
+PH00500,Female,AB-,Cardiology,Dr. Cruz,Deceased,HMO,Pay Ward,43,203368.0,41,2024-01-30,2024-03-11
+PH00501,Male,O+,Emergency,Dr. Lim,Discharged,Cash,Semi-Private,80,217053.73,2,2024-08-13,2024-08-15
+PH00502,Male,O-,Emergency,Dr. Dela Rosa,Discharged,Cash,ICU,74,168906.03,34,2023-07-14,2023-08-17
+PH00503,Male,AB+,Dermatology,Dr. Cruz,Admitted,PhilHealth,Pay Ward,49,13647.18,3,2023-09-18,2023-09-21
+PH00504,Female,B+,Cardiology,Dr. Garcia,Under Observation,HMO,Semi-Private,64,142448.07,16,2023-02-15,2023-03-03
+PH00505,Male,B+,Oncology,Dr. Santos,Discharged,HMO,Pay Ward,32,191297.14,4,2024-03-22,2024-03-26
+PH00506,Male,AB-,Dermatology,Dr. Cruz,Referred,PhilHealth,Pay Ward,64,35852.75,23,2023-01-02,2023-01-25
+PH00507,Female,B+,Cardiology,Dr. Santos,Discharged,HMO,ICU,2,58710.35,20,2024-06-16,2024-07-06
+PH00508,Male,O-,Pediatrics,Dr. Bautista,Discharged,Credit Card,Semi-Private,24,220858.79,25,2024-07-05,2024-07-30
+PH00509,Female,AB-,Orthopedics,Dr. Santos,Admitted,PhilHealth,ICU,87,6990.19,30,2024-11-17,2024-12-17
+PH00510,Female,O-,Dermatology,Dr. Bautista,Under Observation,Credit Card,Private,66,188676.33,18,2023-07-21,2023-08-08
+PH00511,Male,O+,Dermatology,Dr. Reyes,Discharged,HMO,Private,38,119495.78,42,2024-01-08,2024-02-19
+PH00512,Female,A+,Oncology,Dr. Reyes,Under Observation,PhilHealth,Semi-Private,31,112799.5,11,2024-03-17,2024-03-28
+PH00513,Male,O+,Neurology,Dr. Torres,Admitted,HMO,Pay Ward,26,3759.94,29,2023-03-13,2023-04-11
+PH00514,Female,O+,Pediatrics,Dr. Torres,Discharged,PhilHealth,ICU,29,205210.76,17,2024-11-11,2024-11-28
+PH00515,Female,O-,Oncology,Dr. Garcia,Discharged,HMO,ICU,67,91236.58,26,2023-12-05,2023-12-31
+PH00516,Male,AB-,Cardiology,Dr. Cruz,Under Observation,Credit Card,Semi-Private,78,136109.88,23,2024-09-30,2024-10-23
+PH00517,Female,AB-,Cardiology,Dr. Garcia,Discharged,Credit Card,Semi-Private,25,169970.57,20,2023-11-18,2023-12-08
+PH00518,Female,B+,Cardiology,Dr. Bautista,Discharged,HMO,Private,48,176252.13,2,2024-11-10,2024-11-12
+PH00519,Female,A-,Cardiology,Dr. Garcia,Discharged,PhilHealth,General,65,239083.05,24,2023-05-08,2023-06-01
+PH00520,Female,A+,Neurology,Dr. Santos,Referred,Cash,Semi-Private,53,133772.31,31,2023-11-04,2023-12-05
+PH00521,Female,O-,Pediatrics,Dr. Bautista,Admitted,Credit Card,General,67,101130.45,27,2024-06-03,2024-06-30
+PH00522,Male,B+,Emergency,Dr. Torres,Under Observation,Credit Card,Semi-Private,90,238518.5,2,2023-11-13,2023-11-15
+PH00523,Female,AB+,Orthopedics,Dr. Reyes,Discharged,Cash,Pay Ward,18,161243.34,14,2024-11-13,2024-11-27
+PH00524,Male,A-,Neurology,Dr. Torres,Admitted,HMO,Pay Ward,9,75941.29,4,2024-02-23,2024-02-27
+PH00525,Female,A-,Neurology,Dr. Cruz,Admitted,PhilHealth,Private,38,33363.13,13,2023-12-01,2023-12-14
+PH00526,Male,O-,Emergency,Dr. Bautista,Under Observation,HMO,Private,87,210953.52,36,2024-02-17,2024-03-24
+PH00527,Male,B-,Emergency,Dr. Bautista,Referred,Senior Citizen Discount,General,21,91821.04,35,2023-10-30,2023-12-04
+PH00528,Female,A+,Orthopedics,Dr. Santos,Discharged,Credit Card,Semi-Private,65,165796.49,44,2024-07-21,2024-09-03
+PH00529,Female,A-,Orthopedics,Dr. Cruz,Admitted,Senior Citizen Discount,ICU,21,118762.47,8,2023-05-11,2023-05-19
+PH00530,Female,O-,Emergency,Dr. Reyes,Discharged,Credit Card,Private,27,51334.59,2,2023-07-16,2023-07-18
+PH00531,Male,O-,Cardiology,Dr. Lim,Discharged,Credit Card,ICU,70,151218.28,6,2024-03-06,2024-03-12
+PH00532,Female,B+,Neurology,Dr. Bautista,Discharged,Senior Citizen Discount,ICU,44,17049.4,31,2024-11-11,2024-12-12
+PH00533,Male,AB+,Oncology,Dr. Bautista,Discharged,Senior Citizen Discount,Semi-Private,28,104508.93,10,2024-01-24,2024-02-03
+PH00534,Male,B-,Orthopedics,Dr. Santos,Discharged,HMO,General,45,137560.51,44,2024-11-24,2025-01-07
+PH00535,Male,A+,Orthopedics,Dr. Garcia,Admitted,Senior Citizen Discount,Semi-Private,17,110139.65,21,2023-06-28,2023-07-19
+PH00536,Female,AB-,Emergency,Dr. Dela Rosa,Discharged,HMO,Private,40,187670.7,42,2024-09-22,2024-11-03
+PH00537,Female,O+,Pediatrics,Dr. Reyes,Admitted,HMO,ICU,3,207325.39,10,2024-08-05,2024-08-15
+PH00538,Male,AB+,Oncology,Dr. Torres,Discharged,HMO,Semi-Private,76,193268.28,23,2023-11-05,2023-11-28
+PH00539,Male,AB+,Oncology,Dr. Cruz,Discharged,Credit Card,Semi-Private,76,11625.61,3,2024-02-20,2024-02-23
+PH00540,Female,B+,Orthopedics,Dr. Bautista,Under Observation,Credit Card,Semi-Private,66,50143.94,32,2024-07-15,2024-08-16
+PH00541,Male,AB-,Cardiology,Dr. Bautista,Discharged,Senior Citizen Discount,Private,46,135078.66,20,2023-01-01,2023-01-21
+PH00542,Female,A-,Pediatrics,Dr. Torres,Discharged,Credit Card,General,86,233835.87,10,2023-11-08,2023-11-18
+PH00543,Male,A-,Oncology,Dr. Reyes,Admitted,Senior Citizen Discount,Semi-Private,87,209069.28,29,2023-10-21,2023-11-19
+PH00544,Female,B+,Orthopedics,Dr. Dela Rosa,Discharged,Credit Card,Private,30,210948.56,41,2023-08-04,2023-09-14
+PH00545,Male,O-,Oncology,Dr. Garcia,Discharged,PhilHealth,ICU,69,77195.63,34,2024-03-16,2024-04-19
+PH00546,Female,A-,Dermatology,Dr. Bautista,Discharged,PhilHealth,Pay Ward,9,108503.08,37,2024-08-16,2024-09-22
+PH00547,Male,B-,Pediatrics,Dr. Dela Rosa,Referred,Senior Citizen Discount,Private,85,118735.07,20,2024-09-13,2024-10-03
+PH00548,Female,A+,Pediatrics,Dr. Reyes,Admitted,Credit Card,Pay Ward,11,41028.15,8,2024-11-01,2024-11-09
+PH00549,Female,AB+,Dermatology,Dr. Torres,Admitted,Credit Card,Semi-Private,69,9704.9,7,2023-11-26,2023-12-03
+PH00550,Male,AB+,Neurology,Dr. Santos,Admitted,HMO,Semi-Private,91,236831.92,6,2024-04-21,2024-04-27
+PH00551,Male,B-,Dermatology,Dr. Garcia,Discharged,Cash,Private,66,61696.72,11,2024-03-28,2024-04-08
+PH00552,Female,AB-,Emergency,Dr. Cruz,Discharged,Senior Citizen Discount,Pay Ward,88,61507.33,44,2024-03-28,2024-05-11
+PH00553,Male,A-,Emergency,Dr. Bautista,Under Observation,Cash,Semi-Private,31,22678.01,18,2024-11-22,2024-12-10
+PH00554,Female,AB+,Orthopedics,Dr. Reyes,Discharged,Cash,ICU,33,232269.92,42,2023-08-07,2023-09-18
+PH00555,Male,O+,Pediatrics,Dr. Santos,Discharged,Senior Citizen Discount,General,39,145774.8,29,2024-06-07,2024-07-06
+PH00556,Female,AB-,Neurology,Dr. Cruz,Discharged,Credit Card,General,94,167425.14,25,2024-04-29,2024-05-24
+PH00557,Female,A+,Neurology,Dr. Lim,Discharged,Senior Citizen Discount,Semi-Private,46,228071.07,21,2023-06-23,2023-07-14
+PH00558,Female,A+,Oncology,Dr. Reyes,Deceased,Cash,Pay Ward,37,87713.8,3,2024-11-05,2024-11-08
+PH00559,Female,AB+,Oncology,Dr. Reyes,Discharged,Credit Card,Semi-Private,92,156133.81,18,2023-03-28,2023-04-15
+PH00560,Female,B+,Dermatology,Dr. Cruz,Discharged,PhilHealth,Pay Ward,60,11622.26,24,2023-10-18,2023-11-11
+PH00561,Female,AB-,Neurology,Dr. Santos,Discharged,Senior Citizen Discount,ICU,31,48319.59,38,2024-06-11,2024-07-19
+PH00562,Male,AB+,Dermatology,Dr. Lim,Deceased,Senior Citizen Discount,Pay Ward,11,208148.96,10,2024-11-10,2024-11-20
+PH00563,Male,B+,Dermatology,Dr. Dela Rosa,Discharged,Credit Card,Semi-Private,87,192158.55,27,2024-10-10,2024-11-06
+PH00564,Male,AB+,Oncology,Dr. Dela Rosa,Discharged,PhilHealth,ICU,2,88959.39,12,2024-09-26,2024-10-08
+PH00565,Female,O+,Pediatrics,Dr. Torres,Admitted,PhilHealth,Private,27,95449.04,7,2023-12-10,2023-12-17
+PH00566,Female,AB-,Dermatology,Dr. Santos,Admitted,Credit Card,General,2,134321.5,17,2023-04-06,2023-04-23
+PH00567,Female,O-,Cardiology,Dr. Garcia,Discharged,HMO,Semi-Private,21,2059.77,1,2023-08-29,2023-08-30
+PH00568,Female,A+,Pediatrics,Dr. Bautista,Discharged,Senior Citizen Discount,Semi-Private,58,61828.6,26,2024-11-19,2024-12-15
+PH00569,Male,AB+,Neurology,Dr. Cruz,Discharged,Senior Citizen Discount,Semi-Private,5,53641.49,15,2023-11-14,2023-11-29
+PH00570,Male,O+,Neurology,Dr. Torres,Discharged,Cash,ICU,52,64119.77,33,2023-08-19,2023-09-21
+PH00571,Female,B+,Dermatology,Dr. Lim,Discharged,Credit Card,Private,45,201864.65,37,2023-07-23,2023-08-29
+PH00572,Male,B+,Pediatrics,Dr. Cruz,Discharged,Cash,Pay Ward,85,71359.12,31,2023-05-31,2023-07-01
+PH00573,Male,A+,Oncology,Dr. Cruz,Discharged,Cash,Private,93,49497.29,35,2023-01-26,2023-03-02
+PH00574,Female,B-,Oncology,Dr. Santos,Discharged,PhilHealth,ICU,20,127057.34,1,2023-02-17,2023-02-18
+PH00575,Male,AB+,Emergency,Dr. Bautista,Admitted,Senior Citizen Discount,Semi-Private,61,216679.97,8,2023-09-08,2023-09-16
+PH00576,Female,AB-,Neurology,Dr. Garcia,Referred,Cash,General,38,61854.73,12,2024-05-01,2024-05-13
+PH00577,Male,A-,Orthopedics,Dr. Dela Rosa,Admitted,PhilHealth,Semi-Private,20,21476.99,19,2024-09-17,2024-10-06
+PH00578,Female,B+,Emergency,Dr. Reyes,Discharged,Credit Card,Pay Ward,25,90388.37,25,2023-03-16,2023-04-10
+PH00579,Female,AB-,Oncology,Dr. Reyes,Discharged,Cash,General,2,187417.65,32,2024-04-11,2024-05-13
+PH00580,Female,AB-,Pediatrics,Dr. Cruz,Referred,Senior Citizen Discount,Semi-Private,32,138571.26,12,2024-02-29,2024-03-12
+PH00581,Female,O-,Oncology,Dr. Dela Rosa,Discharged,Cash,General,26,204564.76,13,2024-10-06,2024-10-19
+PH00582,Male,AB-,Pediatrics,Dr. Dela Rosa,Discharged,Credit Card,Private,70,239978.85,28,2024-08-12,2024-09-09
+PH00583,Female,AB-,Emergency,Dr. Bautista,Admitted,Cash,ICU,41,198580.29,1,2023-07-19,2023-07-20
+PH00584,Female,O-,Neurology,Dr. Lim,Admitted,Senior Citizen Discount,Semi-Private,67,151743.16,6,2024-01-29,2024-02-04
+PH00585,Female,B+,Oncology,Dr. Lim,Admitted,PhilHealth,Pay Ward,1,124348.71,8,2024-05-21,2024-05-29
+PH00586,Male,AB-,Dermatology,Dr. Torres,Discharged,Senior Citizen Discount,Private,51,11937.13,4,2024-02-14,2024-02-18
+PH00587,Female,B-,Pediatrics,Dr. Santos,Discharged,PhilHealth,Semi-Private,5,246111.85,5,2023-09-07,2023-09-12
+PH00588,Male,B-,Neurology,Dr. Bautista,Referred,HMO,Private,13,97103.32,25,2023-06-01,2023-06-26
+PH00589,Female,O+,Orthopedics,Dr. Bautista,Discharged,Senior Citizen Discount,Pay Ward,19,39752.6,22,2024-11-02,2024-11-24
+PH00590,Male,O-,Pediatrics,Dr. Santos,Admitted,Senior Citizen Discount,Semi-Private,12,167343.8,28,2023-01-06,2023-02-03
+PH00591,Male,O+,Emergency,Dr. Dela Rosa,Admitted,Credit Card,Pay Ward,48,72503.5,39,2023-04-20,2023-05-29
+PH00592,Female,O-,Orthopedics,Dr. Lim,Admitted,Cash,General,25,147273.01,23,2024-03-11,2024-04-03
+PH00593,Male,AB+,Orthopedics,Dr. Lim,Discharged,PhilHealth,Pay Ward,57,147518.44,4,2023-08-13,2023-08-17
+PH00594,Female,AB+,Cardiology,Dr. Dela Rosa,Discharged,PhilHealth,General,35,112541.0,4,2023-06-30,2023-07-04
+PH00595,Female,AB-,Oncology,Dr. Lim,Admitted,Credit Card,Semi-Private,76,209357.42,21,2024-06-14,2024-07-05
+PH00596,Female,A-,Pediatrics,Dr. Cruz,Under Observation,Credit Card,General,94,67711.83,37,2024-04-20,2024-05-27
+PH00597,Male,AB+,Orthopedics,Dr. Bautista,Referred,Cash,Semi-Private,5,113260.88,41,2023-02-21,2023-04-03
+PH00598,Male,A-,Cardiology,Dr. Reyes,Discharged,Cash,Semi-Private,22,135347.65,2,2024-07-24,2024-07-26
+PH00599,Female,AB+,Emergency,Dr. Santos,Discharged,Senior Citizen Discount,ICU,77,166578.93,7,2023-09-13,2023-09-20
+PH00600,Female,A+,Neurology,Dr. Lim,Referred,HMO,Semi-Private,57,196425.02,16,2023-05-05,2023-05-21
+PH00601,Male,AB+,Dermatology,Dr. Torres,Admitted,Cash,General,47,99912.21,17,2024-04-12,2024-04-29
+PH00602,Female,O+,Dermatology,Dr. Lim,Referred,Credit Card,ICU,54,162219.64,20,2023-05-17,2023-06-06
+PH00603,Female,B+,Pediatrics,Dr. Lim,Discharged,Cash,ICU,3,39351.52,23,2024-04-20,2024-05-13
+PH00604,Female,AB-,Orthopedics,Dr. Garcia,Admitted,PhilHealth,Semi-Private,53,233296.73,34,2024-11-14,2024-12-18
+PH00605,Male,O+,Dermatology,Dr. Cruz,Admitted,HMO,Pay Ward,84,96998.58,11,2024-06-27,2024-07-08
+PH00606,Male,B+,Oncology,Dr. Santos,Admitted,Senior Citizen Discount,Pay Ward,31,182921.31,34,2024-07-26,2024-08-29
+PH00607,Male,B-,Dermatology,Dr. Garcia,Discharged,PhilHealth,ICU,69,7044.59,33,2024-09-01,2024-10-04
+PH00608,Female,O+,Dermatology,Dr. Garcia,Discharged,PhilHealth,Semi-Private,88,52886.41,26,2023-11-21,2023-12-17
+PH00609,Female,B-,Dermatology,Dr. Torres,Admitted,HMO,Pay Ward,33,122796.47,2,2024-03-29,2024-03-31
+PH00610,Female,A-,Cardiology,Dr. Bautista,Discharged,Senior Citizen Discount,Semi-Private,72,219806.61,23,2024-09-19,2024-10-12
+PH00611,Male,A-,Orthopedics,Dr. Torres,Discharged,Credit Card,Semi-Private,88,132759.28,41,2024-05-31,2024-07-11
+PH00612,Female,A+,Oncology,Dr. Bautista,Referred,Senior Citizen Discount,ICU,50,232607.88,22,2024-03-12,2024-04-03
+PH00613,Female,AB+,Orthopedics,Dr. Bautista,Discharged,Cash,ICU,84,121981.63,34,2024-07-15,2024-08-18
+PH00614,Female,O+,Pediatrics,Dr. Santos,Under Observation,PhilHealth,Private,16,123631.38,15,2024-04-01,2024-04-16
+PH00615,Female,B-,Pediatrics,Dr. Lim,Discharged,Cash,Pay Ward,76,31697.2,10,2023-06-12,2023-06-22
+PH00616,Male,B+,Pediatrics,Dr. Santos,Admitted,Credit Card,Pay Ward,77,201058.75,15,2024-05-01,2024-05-16
+PH00617,Male,A-,Emergency,Dr. Cruz,Deceased,Cash,Pay Ward,39,63247.42,42,2024-04-05,2024-05-17
+PH00618,Female,AB+,Dermatology,Dr. Bautista,Discharged,Senior Citizen Discount,General,89,225103.9,29,2023-09-23,2023-10-22
+PH00619,Male,A-,Emergency,Dr. Garcia,Discharged,Cash,Semi-Private,46,227884.41,23,2023-09-11,2023-10-04
+PH00620,Male,B+,Cardiology,Dr. Lim,Discharged,Credit Card,ICU,88,235940.91,17,2024-10-14,2024-10-31
+PH00621,Female,AB+,Pediatrics,Dr. Reyes,Discharged,Credit Card,Pay Ward,47,131017.16,9,2023-10-11,2023-10-20
+PH00622,Female,AB+,Oncology,Dr. Cruz,Admitted,Credit Card,Private,44,169919.26,36,2024-06-17,2024-07-23
+PH00623,Male,B-,Orthopedics,Dr. Santos,Referred,Senior Citizen Discount,Pay Ward,9,195071.94,9,2024-05-11,2024-05-20
+PH00624,Female,B-,Dermatology,Dr. Torres,Discharged,Credit Card,Semi-Private,87,34491.63,16,2024-10-03,2024-10-19
+PH00625,Male,O+,Neurology,Dr. Cruz,Discharged,PhilHealth,Semi-Private,50,151037.38,36,2023-09-02,2023-10-08
+PH00626,Female,O+,Oncology,Dr. Cruz,Discharged,Credit Card,ICU,77,10505.88,33,2023-10-09,2023-11-11
+PH00627,Male,O-,Dermatology,Dr. Lim,Admitted,Cash,General,60,125396.39,31,2024-03-26,2024-04-26
+PH00628,Female,AB-,Emergency,Dr. Cruz,Discharged,Cash,ICU,15,40400.99,6,2023-03-21,2023-03-27
+PH00629,Male,O-,Emergency,Dr. Cruz,Admitted,Cash,Pay Ward,36,47364.89,10,2023-10-20,2023-10-30
+PH00630,Male,A+,Oncology,Dr. Reyes,Admitted,Senior Citizen Discount,Private,63,92531.8,16,2023-08-29,2023-09-14
+PH00631,Male,A-,Emergency,Dr. Dela Rosa,Admitted,Cash,ICU,69,109244.42,4,2023-10-06,2023-10-10
+PH00632,Female,O+,Pediatrics,Dr. Torres,Discharged,Senior Citizen Discount,General,86,156546.76,22,2023-12-10,2024-01-01
+PH00633,Male,B-,Cardiology,Dr. Torres,Admitted,Senior Citizen Discount,ICU,80,20458.25,13,2023-11-24,2023-12-07
+PH00634,Male,B+,Orthopedics,Dr. Torres,Discharged,Credit Card,Semi-Private,41,126915.56,16,2024-07-07,2024-07-23
+PH00635,Female,B-,Cardiology,Dr. Bautista,Discharged,PhilHealth,Pay Ward,74,47291.03,29,2023-03-24,2023-04-22
+PH00636,Female,A-,Dermatology,Dr. Garcia,Referred,Credit Card,Pay Ward,24,144345.84,6,2023-05-22,2023-05-28
+PH00637,Male,O-,Orthopedics,Dr. Dela Rosa,Admitted,Credit Card,Pay Ward,82,160076.34,26,2023-06-04,2023-06-30
+PH00638,Male,B-,Orthopedics,Dr. Torres,Discharged,Senior Citizen Discount,Pay Ward,49,140063.9,11,2023-08-25,2023-09-05
+PH00639,Female,AB-,Cardiology,Dr. Cruz,Discharged,Senior Citizen Discount,Pay Ward,18,185097.29,24,2024-01-28,2024-02-21
+PH00640,Female,A+,Oncology,Dr. Cruz,Discharged,Cash,Pay Ward,7,85231.09,29,2023-06-06,2023-07-05
+PH00641,Female,A-,Orthopedics,Dr. Torres,Discharged,Cash,Private,4,191746.43,3,2023-08-08,2023-08-11
+PH00642,Female,O-,Cardiology,Dr. Lim,Discharged,Credit Card,General,90,109326.24,10,2023-03-07,2023-03-17
+PH00643,Female,AB-,Orthopedics,Dr. Torres,Discharged,HMO,Pay Ward,69,122077.76,1,2024-02-29,2024-03-01
+PH00644,Male,B+,Neurology,Dr. Cruz,Discharged,HMO,General,60,162729.33,43,2024-02-22,2024-04-05
+PH00645,Female,O-,Oncology,Dr. Bautista,Admitted,Cash,Pay Ward,55,6552.88,26,2023-12-05,2023-12-31
+PH00646,Male,AB+,Pediatrics,Dr. Santos,Admitted,HMO,ICU,16,164190.57,12,2024-07-09,2024-07-21
+PH00647,Male,AB-,Orthopedics,Dr. Santos,Admitted,Cash,Pay Ward,90,155409.12,14,2024-04-22,2024-05-06
+PH00648,Male,AB-,Neurology,Dr. Dela Rosa,Discharged,Senior Citizen Discount,Semi-Private,82,78842.08,25,2024-03-01,2024-03-26
+PH00649,Female,A+,Pediatrics,Dr. Dela Rosa,Referred,Credit Card,Private,29,23276.98,8,2023-03-05,2023-03-13
+PH00650,Male,A-,Pediatrics,Dr. Torres,Under Observation,PhilHealth,ICU,23,24551.99,43,2023-07-31,2023-09-12
+PH00651,Male,B+,Dermatology,Dr. Reyes,Under Observation,Credit Card,ICU,14,230959.49,4,2024-03-06,2024-03-10
+PH00652,Female,A+,Orthopedics,Dr. Torres,Under Observation,Cash,Semi-Private,79,172941.27,28,2024-02-03,2024-03-02
+PH00653,Male,O-,Cardiology,Dr. Lim,Referred,Cash,Pay Ward,49,33521.45,7,2024-08-21,2024-08-28
+PH00654,Male,A+,Orthopedics,Dr. Torres,Discharged,Credit Card,Private,33,90467.35,10,2023-01-21,2023-01-31
+PH00655,Female,AB-,Neurology,Dr. Dela Rosa,Discharged,Cash,ICU,25,148935.78,36,2024-08-12,2024-09-17
+PH00656,Male,A-,Pediatrics,Dr. Santos,Admitted,HMO,Private,21,209221.78,2,2024-01-25,2024-01-27
+PH00657,Male,O+,Orthopedics,Dr. Cruz,Admitted,HMO,ICU,17,12827.91,26,2024-05-03,2024-05-29
+PH00658,Male,A+,Cardiology,Dr. Torres,Admitted,Cash,Pay Ward,23,60685.02,14,2023-01-07,2023-01-21
+PH00659,Female,AB+,Dermatology,Dr. Cruz,Discharged,Cash,ICU,57,222657.75,16,2023-12-27,2024-01-12
+PH00660,Female,A+,Orthopedics,Dr. Cruz,Discharged,HMO,ICU,81,4273.06,43,2023-11-02,2023-12-15
+PH00661,Female,O-,Oncology,Dr. Reyes,Discharged,Cash,General,58,51946.98,42,2024-02-04,2024-03-17
+PH00662,Male,O-,Dermatology,Dr. Cruz,Referred,Cash,Pay Ward,14,239838.0,17,2024-03-05,2024-03-22
+PH00663,Male,B+,Cardiology,Dr. Santos,Admitted,Credit Card,Semi-Private,93,154123.66,22,2024-07-05,2024-07-27
+PH00664,Female,O-,Neurology,Dr. Bautista,Discharged,PhilHealth,Semi-Private,20,66894.5,4,2024-07-13,2024-07-17
+PH00665,Male,B-,Pediatrics,Dr. Bautista,Discharged,HMO,Pay Ward,30,18613.79,19,2024-09-09,2024-09-28
+PH00666,Male,A-,Orthopedics,Dr. Garcia,Discharged,Credit Card,Semi-Private,19,8991.45,2,2023-08-14,2023-08-16
+PH00667,Female,A-,Cardiology,Dr. Lim,Referred,PhilHealth,Pay Ward,53,62696.78,39,2024-05-14,2024-06-22
+PH00668,Female,O+,Dermatology,Dr. Torres,Admitted,Cash,Semi-Private,56,220608.48,9,2023-08-13,2023-08-22
+PH00669,Male,O+,Oncology,Dr. Lim,Under Observation,Cash,General,77,105146.59,19,2023-10-07,2023-10-26
+PH00670,Male,A-,Cardiology,Dr. Santos,Discharged,Credit Card,Semi-Private,82,180642.68,16,2024-03-22,2024-04-07
+PH00671,Male,AB+,Emergency,Dr. Cruz,Admitted,Cash,ICU,23,229734.69,25,2024-05-12,2024-06-06
+PH00672,Female,O+,Oncology,Dr. Bautista,Discharged,Senior Citizen Discount,Pay Ward,62,103194.03,18,2023-01-30,2023-02-17
+PH00673,Female,B+,Dermatology,Dr. Lim,Admitted,Credit Card,Private,33,49436.79,23,2024-02-03,2024-02-26
+PH00674,Female,O-,Neurology,Dr. Santos,Discharged,PhilHealth,Private,18,130245.25,21,2023-12-11,2024-01-01
+PH00675,Female,A-,Pediatrics,Dr. Bautista,Discharged,Credit Card,Pay Ward,73,227204.75,11,2024-11-15,2024-11-26
+PH00676,Male,AB-,Dermatology,Dr. Cruz,Admitted,HMO,General,33,201484.85,39,2024-11-26,2025-01-04
+PH00677,Female,O+,Neurology,Dr. Lim,Referred,Credit Card,Semi-Private,32,18325.8,41,2024-02-19,2024-03-31
+PH00678,Female,A-,Orthopedics,Dr. Bautista,Discharged,Cash,General,61,173758.05,4,2023-06-19,2023-06-23
+PH00679,Female,B-,Cardiology,Dr. Torres,Under Observation,Cash,Private,54,143830.59,25,2024-04-23,2024-05-18
+PH00680,Female,A+,Emergency,Dr. Dela Rosa,Discharged,Senior Citizen Discount,Pay Ward,17,227050.87,32,2023-05-11,2023-06-12
+PH00681,Female,O-,Oncology,Dr. Torres,Discharged,Senior Citizen Discount,Pay Ward,19,32375.39,30,2024-09-29,2024-10-29
+PH00682,Male,A-,Oncology,Dr. Garcia,Discharged,Senior Citizen Discount,General,91,134440.96,26,2024-06-30,2024-07-26
+PH00683,Male,A+,Cardiology,Dr. Garcia,Discharged,PhilHealth,General,70,220106.75,36,2023-01-28,2023-03-05
+PH00684,Female,O+,Emergency,Dr. Bautista,Discharged,Senior Citizen Discount,Semi-Private,34,103685.9,34,2024-02-08,2024-03-13
+PH00685,Male,A+,Cardiology,Dr. Dela Rosa,Discharged,PhilHealth,ICU,84,121534.74,9,2024-08-29,2024-09-07
+PH00686,Female,O-,Orthopedics,Dr. Santos,Discharged,Senior Citizen Discount,ICU,25,19474.25,12,2024-07-31,2024-08-12
+PH00687,Female,A-,Neurology,Dr. Torres,Referred,PhilHealth,Semi-Private,68,70979.62,2,2024-11-09,2024-11-11
+PH00688,Male,B-,Dermatology,Dr. Santos,Discharged,Credit Card,ICU,74,82477.65,38,2023-01-28,2023-03-07
+PH00689,Male,AB+,Oncology,Dr. Dela Rosa,Under Observation,Credit Card,Private,74,236390.37,5,2023-03-27,2023-04-01
+PH00690,Female,O+,Orthopedics,Dr. Santos,Discharged,Cash,ICU,88,72101.51,5,2024-10-20,2024-10-25
+PH00691,Female,A-,Neurology,Dr. Dela Rosa,Admitted,PhilHealth,Semi-Private,85,116295.45,22,2024-03-14,2024-04-05
+PH00692,Female,O-,Orthopedics,Dr. Bautista,Discharged,HMO,ICU,11,168483.5,5,2023-05-19,2023-05-24
+PH00693,Male,O+,Emergency,Dr. Santos,Discharged,Cash,Pay Ward,91,42221.48,4,2024-04-17,2024-04-21
+PH00694,Female,B+,Oncology,Dr. Torres,Discharged,Credit Card,General,16,122637.71,9,2023-07-06,2023-07-15
+PH00695,Female,A+,Dermatology,Dr. Cruz,Discharged,PhilHealth,Private,90,185157.68,29,2023-02-21,2023-03-22
+PH00696,Female,AB+,Cardiology,Dr. Garcia,Discharged,Senior Citizen Discount,Pay Ward,61,216980.09,22,2023-09-24,2023-10-16
+PH00697,Male,O-,Cardiology,Dr. Cruz,Admitted,HMO,Pay Ward,94,157312.3,27,2024-01-24,2024-02-20
+PH00698,Female,B+,Neurology,Dr. Santos,Referred,Credit Card,Semi-Private,80,167925.27,10,2023-12-02,2023-12-12
+PH00699,Female,AB-,Dermatology,Dr. Cruz,Under Observation,Cash,General,7,33318.3,16,2023-08-05,2023-08-21
+PH00700,Male,A-,Pediatrics,Dr. Torres,Admitted,PhilHealth,General,16,236552.57,42,2024-04-10,2024-05-22
+PH00701,Female,B-,Emergency,Dr. Torres,Discharged,HMO,Private,16,34878.37,42,2023-12-01,2024-01-12
+PH00702,Female,O+,Neurology,Dr. Santos,Discharged,PhilHealth,Semi-Private,40,194118.89,10,2023-12-12,2023-12-22
+PH00703,Male,A+,Pediatrics,Dr. Bautista,Discharged,Senior Citizen Discount,Private,12,67674.45,6,2024-01-24,2024-01-30
+PH00704,Female,O+,Orthopedics,Dr. Cruz,Discharged,Cash,ICU,35,233531.1,5,2023-10-12,2023-10-17
+PH00705,Male,AB+,Emergency,Dr. Bautista,Discharged,PhilHealth,Pay Ward,21,180549.97,6,2024-03-07,2024-03-13
+PH00706,Male,A-,Orthopedics,Dr. Bautista,Discharged,Credit Card,Private,50,188945.8,25,2023-09-16,2023-10-11
+PH00707,Female,O+,Dermatology,Dr. Dela Rosa,Discharged,Cash,Pay Ward,43,56326.67,4,2023-03-25,2023-03-29
+PH00708,Female,A+,Oncology,Dr. Reyes,Discharged,Credit Card,Semi-Private,17,111873.91,40,2024-04-26,2024-06-05
+PH00709,Female,A-,Emergency,Dr. Santos,Under Observation,PhilHealth,ICU,32,155217.67,32,2023-01-20,2023-02-21
+PH00710,Female,O+,Pediatrics,Dr. Garcia,Under Observation,Cash,Semi-Private,41,192953.46,35,2024-07-06,2024-08-10
+PH00711,Male,B-,Oncology,Dr. Torres,Discharged,Credit Card,ICU,6,27781.93,10,2023-02-23,2023-03-05
+PH00712,Female,O-,Cardiology,Dr. Torres,Referred,Senior Citizen Discount,ICU,88,240666.6,34,2023-12-25,2024-01-28
+PH00713,Male,A-,Pediatrics,Dr. Santos,Referred,Senior Citizen Discount,Pay Ward,27,222774.73,36,2023-08-18,2023-09-23
+PH00714,Female,O-,Neurology,Dr. Dela Rosa,Discharged,PhilHealth,Semi-Private,20,69046.45,6,2024-10-27,2024-11-02
+PH00715,Female,AB-,Cardiology,Dr. Lim,Discharged,Cash,Semi-Private,25,206044.54,43,2023-03-12,2023-04-24
+PH00716,Female,A-,Cardiology,Dr. Lim,Discharged,HMO,Private,66,130544.33,16,2024-10-29,2024-11-14
+PH00717,Male,B-,Neurology,Dr. Lim,Referred,Cash,Semi-Private,9,116528.01,19,2023-02-11,2023-03-02
+PH00718,Female,O-,Emergency,Dr. Dela Rosa,Referred,Senior Citizen Discount,Private,92,79979.66,34,2023-02-01,2023-03-07
+PH00719,Female,B+,Cardiology,Dr. Garcia,Discharged,Credit Card,General,53,146080.21,25,2023-09-11,2023-10-06
+PH00720,Female,A+,Dermatology,Dr. Torres,Discharged,HMO,General,61,183012.5,31,2023-07-24,2023-08-24
+PH00721,Female,B+,Pediatrics,Dr. Santos,Admitted,PhilHealth,General,38,103911.36,41,2023-01-21,2023-03-03
+PH00722,Male,O+,Oncology,Dr. Dela Rosa,Discharged,HMO,Semi-Private,3,158046.36,17,2024-09-28,2024-10-15
+PH00723,Female,B-,Cardiology,Dr. Torres,Discharged,PhilHealth,Semi-Private,84,175429.6,30,2023-06-06,2023-07-06
+PH00724,Male,B+,Pediatrics,Dr. Bautista,Under Observation,HMO,Private,70,178358.21,39,2023-09-02,2023-10-11
+PH00725,Male,A-,Orthopedics,Dr. Cruz,Admitted,PhilHealth,ICU,55,14887.59,31,2023-05-10,2023-06-10
+PH00726,Male,O+,Pediatrics,Dr. Cruz,Under Observation,PhilHealth,Private,1,215217.46,19,2024-04-29,2024-05-18
+PH00727,Male,O+,Oncology,Dr. Dela Rosa,Under Observation,HMO,General,70,115646.82,35,2024-11-16,2024-12-21
+PH00728,Male,B+,Pediatrics,Dr. Torres,Admitted,HMO,Private,45,67079.19,29,2023-04-28,2023-05-27
+PH00729,Male,AB-,Neurology,Dr. Reyes,Discharged,PhilHealth,ICU,47,61957.6,1,2024-07-31,2024-08-01
+PH00730,Female,B+,Oncology,Dr. Garcia,Admitted,Senior Citizen Discount,Semi-Private,79,121787.5,4,2023-08-12,2023-08-16
+PH00731,Male,AB-,Emergency,Dr. Lim,Discharged,HMO,Private,26,221934.22,28,2024-04-21,2024-05-19
+PH00732,Male,B-,Orthopedics,Dr. Garcia,Admitted,Cash,General,14,95830.2,18,2023-09-20,2023-10-08
+PH00733,Male,A+,Neurology,Dr. Garcia,Discharged,Credit Card,General,54,187931.99,26,2024-01-13,2024-02-08
+PH00734,Female,B+,Emergency,Dr. Dela Rosa,Admitted,PhilHealth,Semi-Private,71,26011.05,40,2023-06-21,2023-07-31
+PH00735,Female,AB+,Pediatrics,Dr. Bautista,Discharged,PhilHealth,Private,46,120062.06,19,2024-09-12,2024-10-01
+PH00736,Male,AB-,Oncology,Dr. Garcia,Discharged,Credit Card,ICU,31,247938.16,6,2024-09-13,2024-09-19
+PH00737,Female,B+,Orthopedics,Dr. Cruz,Discharged,Senior Citizen Discount,Semi-Private,88,193068.58,1,2023-04-28,2023-04-29
+PH00738,Male,O-,Neurology,Dr. Bautista,Discharged,Credit Card,Private,59,54211.07,8,2023-06-17,2023-06-25
+PH00739,Male,A-,Emergency,Dr. Santos,Admitted,HMO,Pay Ward,29,126357.49,33,2023-11-15,2023-12-18
+PH00740,Female,AB+,Emergency,Dr. Garcia,Admitted,Credit Card,General,17,59938.94,43,2023-04-21,2023-06-03
+PH00741,Male,AB+,Orthopedics,Dr. Garcia,Discharged,PhilHealth,ICU,14,103571.11,21,2024-08-15,2024-09-05
+PH00742,Female,AB-,Dermatology,Dr. Santos,Discharged,Credit Card,ICU,36,195460.84,24,2023-01-27,2023-02-20
+PH00743,Female,O-,Pediatrics,Dr. Garcia,Discharged,Cash,ICU,58,193263.75,25,2023-11-16,2023-12-11
+PH00744,Male,O-,Orthopedics,Dr. Santos,Discharged,HMO,General,24,58568.89,43,2024-08-12,2024-09-24
+PH00745,Male,O+,Emergency,Dr. Bautista,Discharged,Credit Card,Private,63,230711.38,19,2024-11-24,2024-12-13
+PH00746,Female,AB-,Cardiology,Dr. Cruz,Referred,PhilHealth,Semi-Private,91,148956.91,29,2024-01-20,2024-02-18
+PH00747,Male,A+,Neurology,Dr. Santos,Discharged,HMO,Private,25,96221.22,10,2024-02-11,2024-02-21
+PH00748,Male,A-,Orthopedics,Dr. Reyes,Discharged,PhilHealth,Semi-Private,59,126480.02,12,2023-07-23,2023-08-04
+PH00749,Male,B-,Dermatology,Dr. Dela Rosa,Discharged,Senior Citizen Discount,ICU,32,152057.67,33,2023-03-19,2023-04-21
+PH00750,Female,AB+,Emergency,Dr. Dela Rosa,Discharged,Cash,Private,82,140852.85,7,2024-08-29,2024-09-05
+PH00751,Female,B-,Pediatrics,Dr. Santos,Discharged,Senior Citizen Discount,ICU,18,122628.45,17,2024-10-04,2024-10-21
+PH00752,Male,B+,Emergency,Dr. Dela Rosa,Admitted,Cash,Pay Ward,37,127223.34,10,2023-09-06,2023-09-16
+PH00753,Female,B+,Pediatrics,Dr. Garcia,Discharged,Credit Card,ICU,26,45750.15,31,2023-04-15,2023-05-16
+PH00754,Female,B-,Orthopedics,Dr. Lim,Discharged,HMO,ICU,9,203557.76,6,2023-11-05,2023-11-11
+PH00755,Female,B+,Pediatrics,Dr. Lim,Discharged,Credit Card,Semi-Private,64,136356.56,17,2024-12-01,2024-12-18
+PH00756,Female,A+,Oncology,Dr. Dela Rosa,Discharged,Cash,Pay Ward,72,34507.81,37,2024-09-06,2024-10-13
+PH00757,Female,O-,Oncology,Dr. Bautista,Discharged,Cash,ICU,20,192006.96,18,2023-05-04,2023-05-22
+PH00758,Male,B+,Oncology,Dr. Torres,Referred,Cash,ICU,54,233246.11,26,2024-08-02,2024-08-28
+PH00759,Male,O+,Dermatology,Dr. Bautista,Admitted,PhilHealth,Pay Ward,86,236932.11,16,2023-02-12,2023-02-28
+PH00760,Male,B+,Dermatology,Dr. Torres,Admitted,HMO,Pay Ward,83,93516.4,8,2023-12-22,2023-12-30
+PH00761,Female,A-,Cardiology,Dr. Lim,Discharged,Credit Card,Private,30,35608.18,24,2024-06-29,2024-07-23
+PH00762,Female,A+,Dermatology,Dr. Lim,Discharged,Credit Card,Semi-Private,53,130563.11,13,2024-03-14,2024-03-27
+PH00763,Male,A-,Orthopedics,Dr. Santos,Discharged,Senior Citizen Discount,Pay Ward,92,29927.09,29,2024-11-08,2024-12-07
+PH00764,Female,A-,Emergency,Dr. Cruz,Admitted,Cash,Pay Ward,63,233628.88,32,2024-01-15,2024-02-16
+PH00765,Male,O+,Emergency,Dr. Reyes,Admitted,Cash,General,11,47527.75,24,2023-03-12,2023-04-05
+PH00766,Male,A+,Cardiology,Dr. Bautista,Discharged,Cash,Pay Ward,31,64685.93,16,2024-06-02,2024-06-18
+PH00767,Male,A+,Dermatology,Dr. Garcia,Discharged,Credit Card,Semi-Private,49,102845.86,11,2024-10-25,2024-11-05
+PH00768,Female,AB-,Pediatrics,Dr. Torres,Discharged,Senior Citizen Discount,ICU,94,97024.79,32,2023-12-16,2024-01-17
+PH00769,Female,A+,Cardiology,Dr. Dela Rosa,Referred,PhilHealth,ICU,87,199076.4,6,2023-01-13,2023-01-19
+PH00770,Male,A+,Pediatrics,Dr. Garcia,Admitted,HMO,ICU,19,115166.57,35,2024-03-06,2024-04-10
+PH00771,Male,A+,Pediatrics,Dr. Cruz,Discharged,PhilHealth,ICU,12,44350.53,33,2024-05-16,2024-06-18
+PH00772,Male,O+,Neurology,Dr. Torres,Discharged,Credit Card,General,15,68268.05,18,2023-04-19,2023-05-07
+PH00773,Male,B+,Emergency,Dr. Bautista,Admitted,Cash,Pay Ward,31,128260.12,37,2024-03-19,2024-04-25
+PH00774,Female,AB-,Oncology,Dr. Santos,Discharged,HMO,ICU,43,38568.57,13,2024-01-06,2024-01-19
+PH00775,Female,A-,Dermatology,Dr. Garcia,Discharged,Credit Card,Private,37,153690.61,10,2024-10-12,2024-10-22
+PH00776,Male,A+,Pediatrics,Dr. Cruz,Discharged,Credit Card,ICU,79,142305.33,37,2024-04-15,2024-05-22
+PH00777,Male,AB+,Neurology,Dr. Bautista,Admitted,Credit Card,Pay Ward,29,179246.17,26,2023-06-06,2023-07-02
+PH00778,Female,B+,Emergency,Dr. Lim,Discharged,HMO,ICU,26,234550.74,17,2024-03-21,2024-04-07
+PH00779,Female,B+,Oncology,Dr. Lim,Discharged,HMO,General,2,228239.13,1,2023-06-30,2023-07-01
+PH00780,Male,A-,Pediatrics,Dr. Bautista,Referred,Senior Citizen Discount,Semi-Private,84,236626.75,25,2024-06-18,2024-07-13
+PH00781,Male,O+,Pediatrics,Dr. Bautista,Discharged,Senior Citizen Discount,Semi-Private,15,62689.47,34,2024-10-28,2024-12-01
+PH00782,Male,B-,Cardiology,Dr. Bautista,Discharged,PhilHealth,Pay Ward,4,34628.2,39,2023-10-04,2023-11-12
+PH00783,Female,B-,Cardiology,Dr. Torres,Discharged,HMO,Semi-Private,86,76964.62,10,2024-09-22,2024-10-02
+PH00784,Female,B+,Emergency,Dr. Bautista,Discharged,HMO,Semi-Private,50,223981.12,20,2024-07-05,2024-07-25
+PH00785,Female,O-,Oncology,Dr. Garcia,Under Observation,HMO,Private,38,243069.26,7,2024-05-10,2024-05-17
+PH00786,Male,O-,Pediatrics,Dr. Cruz,Discharged,Senior Citizen Discount,Pay Ward,23,215112.59,16,2024-04-21,2024-05-07
+PH00787,Male,A-,Emergency,Dr. Torres,Discharged,Credit Card,Pay Ward,59,29284.39,37,2024-03-22,2024-04-28
+PH00788,Female,B-,Emergency,Dr. Bautista,Admitted,Cash,Semi-Private,90,236962.14,29,2024-08-29,2024-09-27
+PH00789,Female,B+,Orthopedics,Dr. Reyes,Admitted,Senior Citizen Discount,Semi-Private,75,106992.79,12,2023-10-02,2023-10-14
+PH00790,Male,O+,Dermatology,Dr. Dela Rosa,Admitted,HMO,Semi-Private,28,4308.95,17,2023-11-27,2023-12-14
+PH00791,Female,B-,Cardiology,Dr. Reyes,Discharged,Senior Citizen Discount,General,66,111713.65,20,2023-09-09,2023-09-29
+PH00792,Female,B+,Oncology,Dr. Cruz,Discharged,PhilHealth,ICU,8,13425.15,26,2023-03-30,2023-04-25
+PH00793,Male,B+,Pediatrics,Dr. Lim,Admitted,HMO,General,29,136881.72,19,2023-10-13,2023-11-01
+PH00794,Female,A+,Emergency,Dr. Santos,Discharged,PhilHealth,Pay Ward,11,85961.4,12,2024-04-06,2024-04-18
+PH00795,Male,O+,Pediatrics,Dr. Santos,Under Observation,HMO,Private,18,119411.86,21,2023-09-07,2023-09-28
+PH00796,Male,A+,Orthopedics,Dr. Dela Rosa,Under Observation,Senior Citizen Discount,ICU,55,154066.25,42,2024-04-20,2024-06-01
+PH00797,Male,A-,Oncology,Dr. Lim,Under Observation,Credit Card,Private,50,217462.67,34,2024-08-06,2024-09-09
+PH00798,Male,A+,Emergency,Dr. Torres,Discharged,Cash,Pay Ward,14,166151.59,7,2024-09-16,2024-09-23
+PH00799,Male,AB+,Pediatrics,Dr. Torres,Discharged,PhilHealth,Pay Ward,74,109644.12,35,2024-11-15,2024-12-20
+PH00800,Male,A+,Cardiology,Dr. Torres,Under Observation,Senior Citizen Discount,Private,9,205218.11,15,2024-01-24,2024-02-08
+PH00801,Male,AB+,Dermatology,Dr. Santos,Discharged,Credit Card,Private,11,226584.37,1,2023-12-11,2023-12-12
+PH00802,Female,B-,Orthopedics,Dr. Reyes,Discharged,Senior Citizen Discount,Private,63,31700.47,26,2023-01-30,2023-02-25
+PH00803,Male,O-,Oncology,Dr. Santos,Under Observation,PhilHealth,Pay Ward,76,133919.38,35,2024-05-21,2024-06-25
+PH00804,Male,AB-,Orthopedics,Dr. Garcia,Referred,Cash,Semi-Private,67,72558.97,25,2023-11-29,2023-12-24
+PH00805,Female,AB-,Cardiology,Dr. Bautista,Discharged,Senior Citizen Discount,Private,53,13671.18,42,2023-07-06,2023-08-17
+PH00806,Female,B+,Oncology,Dr. Torres,Discharged,HMO,ICU,39,167799.58,15,2024-05-14,2024-05-29
+PH00807,Female,AB-,Orthopedics,Dr. Reyes,Discharged,Credit Card,Pay Ward,78,215967.15,22,2023-08-06,2023-08-28
+PH00808,Male,AB+,Neurology,Dr. Cruz,Under Observation,Senior Citizen Discount,General,56,42399.86,6,2023-12-30,2024-01-05
+PH00809,Female,O+,Cardiology,Dr. Dela Rosa,Referred,Credit Card,General,28,203478.59,15,2023-09-22,2023-10-07
+PH00810,Male,A+,Cardiology,Dr. Cruz,Discharged,HMO,ICU,75,213642.14,24,2023-12-15,2024-01-08
+PH00811,Male,AB+,Cardiology,Dr. Bautista,Discharged,Cash,Semi-Private,39,228756.43,21,2023-10-14,2023-11-04
+PH00812,Male,O+,Neurology,Dr. Reyes,Referred,Cash,Private,25,67790.7,7,2024-09-02,2024-09-09
+PH00813,Male,O-,Neurology,Dr. Santos,Discharged,HMO,Pay Ward,21,226180.36,29,2023-10-10,2023-11-08
+PH00814,Female,AB-,Pediatrics,Dr. Santos,Discharged,Credit Card,Private,10,81524.36,32,2024-07-23,2024-08-24
+PH00815,Female,O-,Emergency,Dr. Garcia,Referred,Senior Citizen Discount,Pay Ward,43,138979.83,32,2023-01-11,2023-02-12
+PH00816,Male,AB-,Dermatology,Dr. Garcia,Discharged,HMO,General,15,14525.85,5,2024-06-13,2024-06-18
+PH00817,Male,A+,Orthopedics,Dr. Santos,Admitted,PhilHealth,Private,83,12882.51,4,2023-07-15,2023-07-19
+PH00818,Male,A-,Pediatrics,Dr. Cruz,Discharged,Credit Card,ICU,48,180652.56,22,2023-03-29,2023-04-20
+PH00819,Female,A+,Orthopedics,Dr. Dela Rosa,Discharged,Cash,Semi-Private,86,112231.03,18,2023-09-05,2023-09-23
+PH00820,Male,B-,Dermatology,Dr. Torres,Under Observation,HMO,ICU,21,65560.51,35,2024-02-21,2024-03-27
+PH00821,Male,AB+,Emergency,Dr. Cruz,Discharged,Cash,Semi-Private,60,49222.55,17,2024-05-15,2024-06-01
+PH00822,Female,B+,Neurology,Dr. Dela Rosa,Deceased,Credit Card,Private,50,168148.47,24,2024-07-22,2024-08-15
+PH00823,Female,A-,Emergency,Dr. Garcia,Admitted,Cash,Private,23,2099.58,2,2023-09-04,2023-09-06
+PH00824,Male,A+,Neurology,Dr. Bautista,Discharged,HMO,Semi-Private,13,201861.01,13,2024-05-02,2024-05-15
+PH00825,Female,O+,Dermatology,Dr. Dela Rosa,Discharged,Credit Card,General,69,21653.9,15,2024-10-23,2024-11-07
+PH00826,Female,A-,Emergency,Dr. Santos,Discharged,PhilHealth,Pay Ward,4,49489.42,5,2024-05-17,2024-05-22
+PH00827,Male,AB+,Pediatrics,Dr. Garcia,Discharged,HMO,ICU,92,97786.63,3,2024-04-03,2024-04-06
+PH00828,Female,AB-,Oncology,Dr. Garcia,Discharged,Senior Citizen Discount,ICU,78,122244.97,37,2023-01-18,2023-02-24
+PH00829,Male,A-,Pediatrics,Dr. Torres,Discharged,HMO,ICU,72,90038.79,37,2023-04-06,2023-05-13
+PH00830,Female,AB-,Orthopedics,Dr. Santos,Discharged,Credit Card,Private,9,81536.62,37,2023-10-29,2023-12-05
+PH00831,Male,AB+,Pediatrics,Dr. Torres,Admitted,HMO,ICU,35,241051.17,3,2023-08-15,2023-08-18
+PH00832,Male,A+,Dermatology,Dr. Santos,Admitted,PhilHealth,Pay Ward,21,161111.76,35,2024-02-19,2024-03-25
+PH00833,Male,AB+,Cardiology,Dr. Torres,Admitted,PhilHealth,Pay Ward,58,7811.37,23,2023-09-07,2023-09-30
+PH00834,Female,A-,Orthopedics,Dr. Dela Rosa,Discharged,Senior Citizen Discount,Semi-Private,18,108683.63,28,2023-11-10,2023-12-08
+PH00835,Male,O+,Emergency,Dr. Cruz,Discharged,Cash,Private,72,219002.16,30,2024-11-10,2024-12-10
+PH00836,Female,O-,Orthopedics,Dr. Bautista,Admitted,Credit Card,Pay Ward,81,76761.13,18,2024-08-18,2024-09-05
+PH00837,Male,A-,Oncology,Dr. Bautista,Discharged,Credit Card,General,43,25449.97,36,2024-01-13,2024-02-18
+PH00838,Male,AB+,Neurology,Dr. Santos,Discharged,Cash,Private,6,190079.42,33,2024-04-29,2024-06-01
+PH00839,Female,O-,Emergency,Dr. Reyes,Under Observation,PhilHealth,Private,86,152291.43,26,2024-07-20,2024-08-15
+PH00840,Male,AB+,Orthopedics,Dr. Lim,Under Observation,PhilHealth,Pay Ward,78,143437.5,40,2024-06-27,2024-08-06
+PH00841,Male,O+,Emergency,Dr. Garcia,Discharged,HMO,General,67,15286.99,17,2023-12-19,2024-01-05
+PH00842,Female,AB+,Emergency,Dr. Garcia,Discharged,Senior Citizen Discount,Semi-Private,12,36843.75,40,2024-03-11,2024-04-20
+PH00843,Male,A+,Emergency,Dr. Santos,Under Observation,Senior Citizen Discount,Pay Ward,12,156392.25,7,2024-07-17,2024-07-24
+PH00844,Male,B+,Neurology,Dr. Dela Rosa,Admitted,Senior Citizen Discount,General,66,53540.31,8,2023-12-05,2023-12-13
+PH00845,Male,AB-,Dermatology,Dr. Torres,Under Observation,HMO,Private,2,127009.38,31,2023-12-27,2024-01-27
+PH00846,Male,AB-,Pediatrics,Dr. Reyes,Under Observation,Senior Citizen Discount,General,15,137130.66,12,2024-04-09,2024-04-21
+PH00847,Female,A-,Emergency,Dr. Cruz,Under Observation,Cash,Private,23,72309.78,31,2023-10-05,2023-11-05
+PH00848,Female,B+,Cardiology,Dr. Torres,Discharged,HMO,Pay Ward,29,237209.44,44,2023-11-10,2023-12-24
+PH00849,Male,AB+,Dermatology,Dr. Torres,Discharged,Cash,Pay Ward,81,210931.1,19,2023-09-15,2023-10-04
+PH00850,Female,O+,Oncology,Dr. Santos,Admitted,HMO,ICU,7,181148.63,10,2023-08-25,2023-09-04
+PH00851,Male,A-,Neurology,Dr. Santos,Admitted,Senior Citizen Discount,ICU,94,21342.48,39,2023-05-04,2023-06-12
+PH00852,Female,AB+,Orthopedics,Dr. Dela Rosa,Admitted,Cash,ICU,28,28320.24,12,2023-07-17,2023-07-29
+PH00853,Male,O-,Neurology,Dr. Garcia,Discharged,Cash,Pay Ward,14,124209.77,20,2023-11-20,2023-12-10
+PH00854,Male,B-,Orthopedics,Dr. Santos,Discharged,Cash,Semi-Private,44,41856.91,37,2023-05-03,2023-06-09
+PH00855,Male,AB+,Neurology,Dr. Santos,Referred,HMO,Pay Ward,30,244609.83,41,2024-07-02,2024-08-12
+PH00856,Male,B+,Orthopedics,Dr. Santos,Admitted,Credit Card,General,81,41313.02,7,2023-07-09,2023-07-16
+PH00857,Male,A-,Emergency,Dr. Dela Rosa,Referred,Senior Citizen Discount,Pay Ward,32,122892.02,14,2023-07-16,2023-07-30
+PH00858,Male,B+,Pediatrics,Dr. Garcia,Under Observation,Cash,Pay Ward,70,92302.02,11,2023-08-10,2023-08-21
+PH00859,Female,A-,Orthopedics,Dr. Cruz,Admitted,Credit Card,Private,88,160567.83,7,2024-05-10,2024-05-17
+PH00860,Male,AB+,Orthopedics,Dr. Cruz,Admitted,Senior Citizen Discount,Private,6,34001.03,29,2023-10-11,2023-11-09
+PH00861,Female,A+,Cardiology,Dr. Lim,Referred,Senior Citizen Discount,Private,27,108718.47,10,2024-08-26,2024-09-05
+PH00862,Male,O-,Orthopedics,Dr. Lim,Admitted,Cash,Pay Ward,82,70126.85,29,2024-06-21,2024-07-20
+PH00863,Female,AB+,Cardiology,Dr. Santos,Admitted,Cash,Semi-Private,88,222162.38,9,2024-09-03,2024-09-12
+PH00864,Female,AB-,Oncology,Dr. Lim,Discharged,HMO,General,24,12065.26,36,2023-10-17,2023-11-22
+PH00865,Female,B+,Emergency,Dr. Garcia,Discharged,Credit Card,General,34,228604.42,10,2023-04-13,2023-04-23
+PH00866,Male,B-,Cardiology,Dr. Dela Rosa,Admitted,Credit Card,Semi-Private,40,208582.55,19,2023-07-18,2023-08-06
+PH00867,Male,B-,Pediatrics,Dr. Cruz,Discharged,Cash,Semi-Private,47,75797.54,31,2023-10-31,2023-12-01
+PH00868,Female,O+,Dermatology,Dr. Torres,Discharged,Senior Citizen Discount,General,79,197744.08,17,2023-08-21,2023-09-07
+PH00869,Male,A-,Emergency,Dr. Cruz,Discharged,Cash,ICU,75,9740.96,9,2024-01-05,2024-01-14
+PH00870,Female,B+,Cardiology,Dr. Cruz,Discharged,Senior Citizen Discount,Private,86,241782.66,33,2023-07-03,2023-08-05
+PH00871,Male,O+,Emergency,Dr. Garcia,Discharged,Senior Citizen Discount,Private,24,132595.55,34,2023-11-06,2023-12-10
+PH00872,Female,B+,Emergency,Dr. Lim,Discharged,Cash,General,65,77213.69,24,2023-01-15,2023-02-08
+PH00873,Female,AB-,Emergency,Dr. Torres,Referred,PhilHealth,Semi-Private,18,91920.64,9,2024-06-30,2024-07-09
+PH00874,Male,A-,Oncology,Dr. Garcia,Discharged,Credit Card,ICU,44,18468.53,7,2023-05-10,2023-05-17
+PH00875,Female,AB+,Pediatrics,Dr. Santos,Discharged,Senior Citizen Discount,General,76,247358.68,16,2023-10-08,2023-10-24
+PH00876,Male,AB+,Neurology,Dr. Dela Rosa,Discharged,Senior Citizen Discount,Private,57,11744.4,19,2023-02-16,2023-03-07
+PH00877,Female,B-,Neurology,Dr. Bautista,Admitted,PhilHealth,Pay Ward,28,164416.97,39,2023-02-25,2023-04-05
+PH00878,Female,AB+,Cardiology,Dr. Cruz,Discharged,HMO,Semi-Private,71,111798.51,6,2024-07-20,2024-07-26
+PH00879,Male,AB+,Emergency,Dr. Bautista,Under Observation,PhilHealth,Pay Ward,23,237331.22,11,2023-10-27,2023-11-07
+PH00880,Male,AB-,Cardiology,Dr. Dela Rosa,Admitted,PhilHealth,General,85,63007.94,12,2023-05-10,2023-05-22
+PH00881,Male,A+,Oncology,Dr. Dela Rosa,Under Observation,Senior Citizen Discount,Private,34,133957.53,42,2024-10-15,2024-11-26
+PH00882,Female,B-,Oncology,Dr. Garcia,Discharged,Credit Card,ICU,11,121624.34,13,2024-05-17,2024-05-30
+PH00883,Male,O+,Orthopedics,Dr. Garcia,Admitted,PhilHealth,Pay Ward,86,176310.88,12,2023-04-16,2023-04-28
+PH00884,Female,O-,Oncology,Dr. Garcia,Discharged,HMO,ICU,35,18866.54,21,2023-01-13,2023-02-03
+PH00885,Female,A+,Orthopedics,Dr. Bautista,Referred,Cash,Private,93,50059.7,10,2024-08-10,2024-08-20
+PH00886,Male,O+,Pediatrics,Dr. Garcia,Admitted,PhilHealth,Pay Ward,42,55212.08,20,2023-10-19,2023-11-08
+PH00887,Male,A-,Cardiology,Dr. Dela Rosa,Discharged,PhilHealth,ICU,28,185061.39,36,2024-04-25,2024-05-31
+PH00888,Female,A+,Dermatology,Dr. Santos,Discharged,HMO,ICU,82,48906.4,28,2024-05-05,2024-06-02
+PH00889,Female,AB-,Pediatrics,Dr. Garcia,Discharged,Credit Card,Pay Ward,78,144225.96,24,2024-03-27,2024-04-20
+PH00890,Male,O+,Oncology,Dr. Reyes,Admitted,PhilHealth,Private,82,55380.47,5,2023-12-15,2023-12-20
+PH00891,Male,A-,Pediatrics,Dr. Lim,Discharged,PhilHealth,ICU,92,215682.99,37,2023-07-08,2023-08-14
+PH00892,Male,B-,Pediatrics,Dr. Bautista,Admitted,Credit Card,General,24,235661.99,12,2023-02-22,2023-03-06
+PH00893,Male,O-,Pediatrics,Dr. Reyes,Discharged,HMO,Pay Ward,8,130586.26,35,2023-09-16,2023-10-21
+PH00894,Male,A-,Oncology,Dr. Garcia,Admitted,PhilHealth,Semi-Private,53,89372.6,40,2024-05-04,2024-06-13
+PH00895,Female,AB+,Dermatology,Dr. Dela Rosa,Under Observation,Credit Card,Semi-Private,72,60046.33,2,2023-04-27,2023-04-29
+PH00896,Female,B+,Emergency,Dr. Santos,Under Observation,PhilHealth,Private,4,14345.69,41,2023-03-08,2023-04-18
+PH00897,Female,A-,Pediatrics,Dr. Cruz,Under Observation,Cash,General,91,68588.02,39,2024-02-15,2024-03-25
+PH00898,Female,A-,Orthopedics,Dr. Torres,Discharged,Senior Citizen Discount,ICU,5,164250.47,42,2024-05-18,2024-06-29
+PH00899,Male,O-,Oncology,Dr. Lim,Discharged,Cash,Semi-Private,49,134337.0,9,2023-03-17,2023-03-26
+PH00900,Male,B+,Pediatrics,Dr. Torres,Admitted,PhilHealth,Private,30,236122.24,22,2024-08-13,2024-09-04
+PH00901,Male,AB+,Dermatology,Dr. Garcia,Discharged,HMO,General,72,100276.76,5,2024-10-06,2024-10-11
+PH00902,Female,O+,Emergency,Dr. Lim,Discharged,Senior Citizen Discount,General,63,174078.11,12,2023-02-24,2023-03-08
+PH00903,Female,O+,Oncology,Dr. Lim,Discharged,Cash,Private,47,123352.04,1,2023-06-05,2023-06-06
+PH00904,Male,A-,Neurology,Dr. Santos,Discharged,Credit Card,Private,26,129118.9,44,2023-06-02,2023-07-16
+PH00905,Male,AB-,Emergency,Dr. Lim,Discharged,HMO,ICU,57,68408.03,22,2024-07-30,2024-08-21
+PH00906,Female,AB-,Orthopedics,Dr. Bautista,Referred,Cash,Private,37,114827.79,38,2023-11-08,2023-12-16
+PH00907,Female,B+,Pediatrics,Dr. Reyes,Discharged,Credit Card,ICU,7,118754.68,19,2023-03-29,2023-04-17
+PH00908,Male,B+,Dermatology,Dr. Reyes,Admitted,PhilHealth,ICU,40,177247.35,16,2023-09-12,2023-09-28
+PH00909,Male,AB+,Neurology,Dr. Reyes,Discharged,Credit Card,Pay Ward,92,235278.72,31,2023-05-02,2023-06-02
+PH00910,Female,O-,Dermatology,Dr. Bautista,Admitted,Cash,General,39,83671.68,3,2024-07-25,2024-07-28
+PH00911,Male,B-,Neurology,Dr. Torres,Discharged,Cash,General,62,12465.72,23,2024-03-02,2024-03-25
+PH00912,Male,O+,Oncology,Dr. Santos,Referred,PhilHealth,General,92,125081.19,42,2024-09-12,2024-10-24
+PH00913,Male,O-,Neurology,Dr. Lim,Referred,Credit Card,Pay Ward,78,137026.41,18,2024-09-02,2024-09-20
+PH00914,Female,A+,Orthopedics,Dr. Bautista,Discharged,Credit Card,ICU,53,43773.26,26,2024-09-25,2024-10-21
+PH00915,Female,O+,Orthopedics,Dr. Reyes,Referred,PhilHealth,ICU,4,190595.22,13,2023-08-20,2023-09-02
+PH00916,Female,O-,Cardiology,Dr. Garcia,Deceased,Credit Card,Private,82,246262.42,18,2024-06-19,2024-07-07
+PH00917,Female,O+,Orthopedics,Dr. Cruz,Under Observation,PhilHealth,Pay Ward,25,236552.13,3,2024-01-25,2024-01-28
+PH00918,Female,B-,Emergency,Dr. Lim,Under Observation,HMO,Private,7,50882.3,23,2024-04-06,2024-04-29
+PH00919,Female,A+,Neurology,Dr. Bautista,Discharged,Cash,Pay Ward,28,219090.08,3,2024-03-29,2024-04-01
+PH00920,Female,AB-,Orthopedics,Dr. Dela Rosa,Admitted,HMO,Private,69,176714.42,25,2023-11-01,2023-11-26
+PH00921,Male,AB-,Oncology,Dr. Bautista,Discharged,Senior Citizen Discount,Semi-Private,67,114553.95,27,2024-08-25,2024-09-21
+PH00922,Male,B-,Dermatology,Dr. Santos,Discharged,Senior Citizen Discount,General,20,136071.53,44,2024-03-15,2024-04-28
+PH00923,Male,AB+,Dermatology,Dr. Santos,Deceased,Senior Citizen Discount,General,83,212700.84,27,2023-11-09,2023-12-06
+PH00924,Male,A+,Cardiology,Dr. Bautista,Discharged,PhilHealth,ICU,11,121073.47,39,2024-08-05,2024-09-13
+PH00925,Male,A-,Dermatology,Dr. Reyes,Admitted,Credit Card,Semi-Private,67,94555.43,25,2024-09-27,2024-10-22
+PH00926,Male,O-,Neurology,Dr. Cruz,Under Observation,HMO,General,87,124325.38,24,2023-03-03,2023-03-27
+PH00927,Male,A+,Cardiology,Dr. Lim,Under Observation,HMO,ICU,7,145624.19,8,2024-09-16,2024-09-24
+PH00928,Female,AB+,Neurology,Dr. Santos,Deceased,HMO,Semi-Private,23,48891.26,9,2023-04-12,2023-04-21
+PH00929,Female,AB+,Oncology,Dr. Lim,Discharged,HMO,General,61,225425.12,37,2023-08-01,2023-09-07
+PH00930,Male,B-,Cardiology,Dr. Reyes,Discharged,Senior Citizen Discount,Private,71,169198.36,30,2024-10-02,2024-11-01
+PH00931,Male,O+,Pediatrics,Dr. Lim,Discharged,HMO,Pay Ward,34,159050.69,19,2023-08-05,2023-08-24
+PH00932,Female,A+,Emergency,Dr. Garcia,Discharged,Credit Card,Semi-Private,19,26675.06,16,2023-09-28,2023-10-14
+PH00933,Male,O-,Emergency,Dr. Santos,Discharged,Senior Citizen Discount,ICU,58,151835.14,24,2024-11-07,2024-12-01
+PH00934,Male,A+,Neurology,Dr. Reyes,Discharged,HMO,Semi-Private,9,31998.24,44,2023-03-25,2023-05-08
+PH00935,Female,B+,Dermatology,Dr. Reyes,Under Observation,PhilHealth,ICU,48,21517.02,21,2023-06-10,2023-07-01
+PH00936,Male,O+,Pediatrics,Dr. Cruz,Admitted,Cash,Semi-Private,82,132773.1,36,2023-09-03,2023-10-09
+PH00937,Female,O-,Cardiology,Dr. Cruz,Discharged,Cash,ICU,41,101890.81,40,2023-06-27,2023-08-06
+PH00938,Male,AB-,Pediatrics,Dr. Garcia,Admitted,Cash,General,48,148024.95,39,2024-07-19,2024-08-27
+PH00939,Female,O-,Pediatrics,Dr. Reyes,Discharged,Senior Citizen Discount,Private,45,24127.1,6,2023-03-18,2023-03-24
+PH00940,Female,A-,Dermatology,Dr. Torres,Discharged,HMO,General,25,108883.8,5,2023-06-10,2023-06-15
+PH00941,Female,B-,Cardiology,Dr. Reyes,Under Observation,Senior Citizen Discount,Private,78,45347.11,14,2023-01-03,2023-01-17
+PH00942,Male,A-,Oncology,Dr. Cruz,Admitted,Credit Card,General,25,246800.82,42,2024-02-23,2024-04-05
+PH00943,Female,O-,Dermatology,Dr. Torres,Under Observation,PhilHealth,General,19,141165.25,4,2024-04-06,2024-04-10
+PH00944,Male,O+,Pediatrics,Dr. Santos,Discharged,PhilHealth,Semi-Private,39,172484.34,8,2024-08-31,2024-09-08
+PH00945,Male,A+,Pediatrics,Dr. Santos,Under Observation,Cash,Pay Ward,79,82703.73,24,2024-04-26,2024-05-20
+PH00946,Male,AB-,Oncology,Dr. Lim,Admitted,Cash,ICU,80,25495.25,11,2023-10-26,2023-11-06
+PH00947,Male,A+,Pediatrics,Dr. Bautista,Admitted,Cash,ICU,27,244015.97,17,2023-02-03,2023-02-20
+PH00948,Female,O+,Pediatrics,Dr. Cruz,Admitted,HMO,ICU,74,72992.24,21,2023-08-26,2023-09-16
+PH00949,Female,O-,Pediatrics,Dr. Bautista,Under Observation,Credit Card,Private,63,107104.43,26,2023-10-23,2023-11-18
+PH00950,Male,AB+,Emergency,Dr. Torres,Admitted,Credit Card,ICU,68,163166.25,43,2023-10-17,2023-11-29
+PH00951,Male,A+,Dermatology,Dr. Cruz,Admitted,Credit Card,ICU,19,8124.93,44,2024-04-09,2024-05-23
+PH00952,Female,AB+,Orthopedics,Dr. Garcia,Deceased,Credit Card,Semi-Private,28,202944.26,27,2023-03-14,2023-04-10
+PH00953,Male,A+,Dermatology,Dr. Reyes,Under Observation,Cash,General,85,135071.39,16,2023-08-28,2023-09-13
+PH00954,Female,A+,Oncology,Dr. Garcia,Discharged,PhilHealth,ICU,78,70997.86,26,2023-09-28,2023-10-24
+PH00955,Male,AB-,Pediatrics,Dr. Torres,Admitted,Cash,Pay Ward,33,17278.78,33,2024-10-02,2024-11-04
+PH00956,Male,B-,Dermatology,Dr. Cruz,Discharged,Credit Card,ICU,10,42299.61,31,2024-08-26,2024-09-26
+PH00957,Female,B-,Emergency,Dr. Dela Rosa,Discharged,Cash,Private,83,223968.4,6,2024-11-08,2024-11-14
+PH00958,Male,B+,Oncology,Dr. Torres,Admitted,Credit Card,Private,30,172134.01,44,2023-07-22,2023-09-04
+PH00959,Female,A-,Neurology,Dr. Dela Rosa,Referred,Senior Citizen Discount,Private,22,63975.63,8,2024-03-11,2024-03-19
+PH00960,Male,O+,Dermatology,Dr. Reyes,Referred,PhilHealth,ICU,3,18268.99,7,2023-04-28,2023-05-05
+PH00961,Male,O+,Neurology,Dr. Santos,Discharged,Senior Citizen Discount,Semi-Private,82,173272.6,34,2024-07-11,2024-08-14
+PH00962,Male,O+,Pediatrics,Dr. Santos,Discharged,HMO,Pay Ward,75,143957.12,44,2023-08-19,2023-10-02
+PH00963,Female,B+,Emergency,Dr. Torres,Discharged,Cash,ICU,48,102320.84,14,2024-10-25,2024-11-08
+PH00964,Male,B-,Emergency,Dr. Bautista,Deceased,HMO,Semi-Private,2,92175.64,16,2023-06-02,2023-06-18
+PH00965,Male,O-,Dermatology,Dr. Cruz,Deceased,Cash,Semi-Private,76,55769.94,43,2023-09-30,2023-11-12
+PH00966,Male,AB+,Oncology,Dr. Cruz,Admitted,Senior Citizen Discount,ICU,54,168063.59,9,2023-05-26,2023-06-04
+PH00967,Male,AB-,Oncology,Dr. Santos,Under Observation,Credit Card,ICU,6,242725.67,10,2023-03-15,2023-03-25
+PH00968,Female,AB+,Emergency,Dr. Lim,Admitted,Credit Card,Semi-Private,40,45577.38,17,2023-03-03,2023-03-20
+PH00969,Female,O-,Oncology,Dr. Garcia,Admitted,Cash,Semi-Private,93,150084.92,12,2023-06-19,2023-07-01
+PH00970,Male,AB-,Emergency,Dr. Lim,Discharged,Credit Card,Semi-Private,94,107197.89,6,2023-11-11,2023-11-17
+PH00971,Female,B+,Dermatology,Dr. Reyes,Discharged,Senior Citizen Discount,ICU,2,112778.8,19,2024-09-01,2024-09-20
+PH00972,Male,O-,Orthopedics,Dr. Garcia,Admitted,Credit Card,Semi-Private,73,65028.53,43,2024-08-05,2024-09-17
+PH00973,Male,O+,Emergency,Dr. Garcia,Admitted,Senior Citizen Discount,Private,2,206633.45,41,2023-10-23,2023-12-03
+PH00974,Male,A-,Neurology,Dr. Torres,Discharged,HMO,ICU,93,122343.39,29,2024-03-25,2024-04-23
+PH00975,Female,A+,Oncology,Dr. Santos,Referred,Senior Citizen Discount,Private,74,136764.65,6,2023-05-08,2023-05-14
+PH00976,Female,AB+,Emergency,Dr. Lim,Discharged,PhilHealth,General,55,77580.71,25,2024-04-24,2024-05-19
+PH00977,Female,B-,Emergency,Dr. Lim,Discharged,PhilHealth,ICU,72,47088.5,24,2023-11-08,2023-12-02
+PH00978,Female,B-,Dermatology,Dr. Santos,Admitted,PhilHealth,General,60,23305.78,25,2024-02-17,2024-03-13
+PH00979,Female,B+,Oncology,Dr. Lim,Admitted,Cash,Semi-Private,6,179101.55,16,2023-10-06,2023-10-22
+PH00980,Female,AB-,Orthopedics,Dr. Dela Rosa,Admitted,Cash,Semi-Private,19,50666.1,16,2024-05-27,2024-06-12
+PH00981,Female,B-,Dermatology,Dr. Santos,Discharged,Cash,Pay Ward,27,173138.69,6,2024-07-06,2024-07-12
+PH00982,Female,O+,Orthopedics,Dr. Torres,Discharged,Senior Citizen Discount,Semi-Private,1,98813.36,37,2024-05-20,2024-06-26
+PH00983,Female,AB+,Dermatology,Dr. Bautista,Admitted,Cash,General,33,105112.15,21,2024-03-24,2024-04-14
+PH00984,Male,O-,Oncology,Dr. Garcia,Admitted,HMO,Semi-Private,40,118356.02,4,2023-03-24,2023-03-28
+PH00985,Female,O+,Cardiology,Dr. Torres,Discharged,PhilHealth,ICU,32,93191.71,34,2024-09-04,2024-10-08
+PH00986,Female,B+,Oncology,Dr. Cruz,Admitted,Senior Citizen Discount,Semi-Private,69,26953.75,28,2023-02-10,2023-03-10
+PH00987,Female,O+,Oncology,Dr. Reyes,Discharged,PhilHealth,Pay Ward,17,78788.69,38,2024-03-18,2024-04-25
+PH00988,Female,O-,Orthopedics,Dr. Bautista,Admitted,Cash,Semi-Private,8,166606.12,41,2023-11-27,2024-01-07
+PH00989,Female,A-,Orthopedics,Dr. Cruz,Under Observation,Senior Citizen Discount,General,57,167114.53,28,2024-09-10,2024-10-08
+PH00990,Female,B+,Oncology,Dr. Garcia,Discharged,Credit Card,General,42,72983.63,17,2023-09-14,2023-10-01
+PH00991,Female,A-,Oncology,Dr. Lim,Discharged,HMO,Semi-Private,9,116105.45,14,2023-01-27,2023-02-10
+PH00992,Female,A+,Oncology,Dr. Santos,Under Observation,Cash,General,87,49974.91,7,2023-04-04,2023-04-11
+PH00993,Female,A-,Orthopedics,Dr. Garcia,Admitted,Cash,General,35,54172.28,22,2023-08-23,2023-09-14
+PH00994,Female,A+,Oncology,Dr. Torres,Admitted,HMO,Pay Ward,71,7715.68,1,2024-11-21,2024-11-22
+PH00995,Female,A+,Oncology,Dr. Reyes,Under Observation,HMO,ICU,79,224393.14,29,2024-08-12,2024-09-10
+PH00996,Male,A-,Pediatrics,Dr. Torres,Under Observation,Credit Card,Pay Ward,53,54255.25,31,2024-08-24,2024-09-24
+PH00997,Male,B+,Cardiology,Dr. Bautista,Referred,Cash,Private,54,58428.4,30,2023-01-22,2023-02-21
+PH00998,Female,AB-,Neurology,Dr. Bautista,Discharged,Cash,Pay Ward,84,71341.16,15,2024-11-19,2024-12-04
+PH00999,Female,O-,Cardiology,Dr. Reyes,Discharged,PhilHealth,Semi-Private,25,33597.2,18,2023-10-03,2023-10-21
+PH01000,Male,O+,Pediatrics,Dr. Dela Rosa,Discharged,Senior Citizen Discount,ICU,67,160537.2,35,2024-08-13,2024-09-17
+PH01001,Female,O+,Neurology,Dr. Cruz,Discharged,Senior Citizen Discount,Semi-Private,62,20635.45,30,2023-02-11,2023-03-13
+PH01002,Male,O-,Dermatology,Dr. Cruz,Admitted,PhilHealth,Private,55,35282.2,34,2023-06-29,2023-08-02
+PH01003,Male,AB+,Oncology,Dr. Bautista,Discharged,Senior Citizen Discount,ICU,46,161899.67,42,2024-04-26,2024-06-07
+PH01004,Male,AB+,Pediatrics,Dr. Bautista,Referred,HMO,General,24,86235.83,11,2024-06-15,2024-06-26
+PH01005,Male,A+,Dermatology,Dr. Lim,Admitted,Senior Citizen Discount,Pay Ward,46,177571.06,27,2024-10-29,2024-11-25
+PH01006,Male,A+,Oncology,Dr. Santos,Admitted,Senior Citizen Discount,Semi-Private,22,140241.34,24,2024-03-28,2024-04-21
+PH01007,Female,B+,Orthopedics,Dr. Lim,Discharged,PhilHealth,Private,11,65493.25,35,2023-10-12,2023-11-16
+PH01008,Male,B-,Emergency,Dr. Lim,Discharged,Credit Card,General,48,163405.33,39,2023-07-05,2023-08-13
+PH01009,Female,A-,Pediatrics,Dr. Dela Rosa,Discharged,Senior Citizen Discount,Pay Ward,8,30835.87,8,2024-08-22,2024-08-30
+PH01010,Female,A+,Orthopedics,Dr. Cruz,Discharged,Senior Citizen Discount,General,39,135029.78,18,2024-03-22,2024-04-09
+PH01011,Male,O+,Pediatrics,Dr. Dela Rosa,Discharged,Credit Card,Pay Ward,35,110412.73,13,2024-10-12,2024-10-25
+PH01012,Male,B+,Pediatrics,Dr. Dela Rosa,Admitted,PhilHealth,ICU,49,68432.65,24,2024-05-18,2024-06-11
+PH01013,Female,A-,Orthopedics,Dr. Reyes,Referred,Credit Card,General,46,151793.24,23,2023-04-04,2023-04-27
+PH01014,Male,B+,Neurology,Dr. Cruz,Referred,PhilHealth,General,38,218090.73,12,2024-04-26,2024-05-08
+PH01015,Male,A-,Cardiology,Dr. Santos,Admitted,HMO,General,8,249728.37,30,2023-12-23,2024-01-22
+PH01016,Female,A-,Oncology,Dr. Torres,Discharged,PhilHealth,ICU,54,152725.17,31,2024-02-23,2024-03-25
+PH01017,Female,O-,Pediatrics,Dr. Bautista,Under Observation,HMO,Private,37,102367.06,28,2023-12-08,2024-01-05
+PH01018,Male,A+,Oncology,Dr. Bautista,Referred,HMO,Pay Ward,91,57851.36,22,2023-11-25,2023-12-17
+PH01019,Female,AB-,Emergency,Dr. Santos,Discharged,PhilHealth,General,92,65759.83,44,2024-11-17,2024-12-31
+PH01020,Male,B+,Orthopedics,Dr. Dela Rosa,Admitted,Cash,ICU,40,120904.83,28,2023-04-18,2023-05-16
+PH01021,Male,AB-,Oncology,Dr. Lim,Discharged,PhilHealth,Private,34,93084.87,13,2023-06-14,2023-06-27
+PH01022,Male,B+,Orthopedics,Dr. Reyes,Under Observation,Senior Citizen Discount,Pay Ward,79,228626.0,25,2023-12-04,2023-12-29
+PH01023,Female,O-,Oncology,Dr. Dela Rosa,Deceased,Senior Citizen Discount,ICU,17,93337.28,44,2024-02-26,2024-04-10
+PH01024,Female,O+,Cardiology,Dr. Bautista,Discharged,Cash,Pay Ward,33,94614.26,7,2024-05-22,2024-05-29
+PH01025,Female,AB-,Cardiology,Dr. Garcia,Referred,HMO,General,47,97116.56,6,2023-10-23,2023-10-29
+PH01026,Female,O+,Cardiology,Dr. Lim,Admitted,Cash,Private,52,209481.81,24,2024-11-09,2024-12-03
+PH01027,Female,AB+,Cardiology,Dr. Bautista,Deceased,Senior Citizen Discount,ICU,80,163395.5,19,2024-02-15,2024-03-05
+PH01028,Male,A+,Cardiology,Dr. Garcia,Discharged,Cash,Private,93,154313.87,19,2024-07-17,2024-08-05
+PH01029,Male,A+,Cardiology,Dr. Dela Rosa,Under Observation,PhilHealth,General,9,84867.47,36,2023-02-07,2023-03-15
+PH01030,Male,B-,Orthopedics,Dr. Santos,Discharged,Cash,Private,33,204840.24,9,2024-04-10,2024-04-19
+PH01031,Male,O-,Pediatrics,Dr. Santos,Discharged,HMO,Private,60,11514.24,36,2023-04-01,2023-05-07
+PH01032,Female,O+,Oncology,Dr. Lim,Discharged,PhilHealth,Semi-Private,93,217957.7,38,2023-11-19,2023-12-27
+PH01033,Male,A-,Cardiology,Dr. Bautista,Deceased,Credit Card,Private,77,129161.98,40,2023-09-16,2023-10-26
+PH01034,Female,B+,Orthopedics,Dr. Cruz,Under Observation,Senior Citizen Discount,Pay Ward,21,100766.06,29,2023-11-28,2023-12-27
+PH01035,Male,A+,Orthopedics,Dr. Garcia,Under Observation,Senior Citizen Discount,ICU,58,125297.49,24,2023-04-29,2023-05-23
+PH01036,Female,AB-,Orthopedics,Dr. Reyes,Referred,Cash,Semi-Private,85,167519.05,5,2024-02-18,2024-02-23
+PH01037,Female,B+,Pediatrics,Dr. Bautista,Discharged,PhilHealth,ICU,69,5165.83,42,2024-06-10,2024-07-22
+PH01038,Male,B+,Oncology,Dr. Reyes,Discharged,Credit Card,ICU,10,218144.86,26,2023-01-02,2023-01-28
+PH01039,Male,B-,Pediatrics,Dr. Bautista,Discharged,PhilHealth,General,6,112791.4,14,2024-11-04,2024-11-18
+PH01040,Male,O+,Neurology,Dr. Cruz,Discharged,Senior Citizen Discount,General,13,87055.7,39,2024-07-09,2024-08-17
+PH01041,Male,A+,Dermatology,Dr. Cruz,Discharged,PhilHealth,Semi-Private,65,36284.9,29,2024-04-18,2024-05-17
+PH01042,Female,B+,Orthopedics,Dr. Lim,Discharged,Credit Card,General,20,110987.41,6,2024-02-28,2024-03-05
+PH01043,Male,A+,Neurology,Dr. Lim,Discharged,Cash,General,57,125088.05,7,2023-02-25,2023-03-04
+PH01044,Male,A-,Emergency,Dr. Cruz,Discharged,HMO,General,46,102104.38,37,2023-07-12,2023-08-18
+PH01045,Female,B-,Cardiology,Dr. Torres,Discharged,PhilHealth,ICU,8,170307.7,18,2024-06-14,2024-07-02
+PH01046,Male,A-,Dermatology,Dr. Cruz,Discharged,HMO,Semi-Private,10,106382.34,23,2024-01-06,2024-01-29
+PH01047,Male,A+,Cardiology,Dr. Santos,Deceased,Senior Citizen Discount,ICU,73,240431.56,44,2024-09-29,2024-11-12
+PH01048,Male,AB+,Pediatrics,Dr. Santos,Under Observation,Cash,Pay Ward,67,150620.82,38,2024-05-25,2024-07-02
+PH01049,Male,AB-,Dermatology,Dr. Torres,Referred,Cash,ICU,11,202254.53,1,2024-10-02,2024-10-03
+PH01050,Male,A+,Oncology,Dr. Dela Rosa,Discharged,PhilHealth,Pay Ward,12,29120.26,4,2024-03-28,2024-04-01
+PH01051,Female,O+,Neurology,Dr. Garcia,Discharged,Cash,Private,10,100528.24,44,2023-02-22,2023-04-07
+PH01052,Male,B+,Oncology,Dr. Dela Rosa,Under Observation,PhilHealth,Private,25,85538.23,35,2023-07-28,2023-09-01
+PH01053,Male,B+,Pediatrics,Dr. Reyes,Discharged,PhilHealth,Pay Ward,49,143231.63,23,2023-10-01,2023-10-24
+PH01054,Male,A-,Cardiology,Dr. Dela Rosa,Discharged,HMO,Pay Ward,49,215556.15,27,2024-07-16,2024-08-12
+PH01055,Male,AB-,Dermatology,Dr. Bautista,Discharged,Cash,ICU,89,21427.88,26,2023-05-15,2023-06-10
+PH01056,Male,B-,Oncology,Dr. Dela Rosa,Discharged,PhilHealth,Pay Ward,11,19998.55,8,2023-10-22,2023-10-30
+PH01057,Female,AB+,Oncology,Dr. Bautista,Discharged,HMO,Semi-Private,62,212878.79,43,2024-03-24,2024-05-06
+PH01058,Male,O-,Cardiology,Dr. Torres,Discharged,Credit Card,Private,36,54786.82,16,2024-05-11,2024-05-27
+PH01059,Female,AB-,Dermatology,Dr. Santos,Admitted,HMO,Private,39,167850.81,41,2023-05-05,2023-06-15
+PH01060,Female,B+,Neurology,Dr. Lim,Discharged,HMO,Pay Ward,53,136633.78,3,2023-01-30,2023-02-02
+PH01061,Male,O+,Cardiology,Dr. Bautista,Discharged,PhilHealth,General,90,208557.61,32,2024-10-07,2024-11-08
+PH01062,Male,AB-,Oncology,Dr. Santos,Under Observation,Senior Citizen Discount,General,78,33022.05,5,2024-09-15,2024-09-20
+PH01063,Male,A-,Neurology,Dr. Garcia,Discharged,Senior Citizen Discount,Pay Ward,56,34186.18,20,2023-09-03,2023-09-23
+PH01064,Male,A-,Neurology,Dr. Reyes,Discharged,Senior Citizen Discount,Semi-Private,1,140090.95,14,2023-06-12,2023-06-26
+PH01065,Female,O-,Cardiology,Dr. Garcia,Under Observation,HMO,General,56,236701.91,32,2023-11-15,2023-12-17
+PH01066,Male,O+,Oncology,Dr. Torres,Discharged,PhilHealth,Pay Ward,4,104919.44,26,2024-07-18,2024-08-13
+PH01067,Male,B-,Pediatrics,Dr. Dela Rosa,Discharged,Cash,Semi-Private,30,83081.64,6,2023-01-15,2023-01-21
+PH01068,Male,AB-,Oncology,Dr. Dela Rosa,Discharged,HMO,Semi-Private,12,152458.95,36,2024-07-19,2024-08-24
+PH01069,Male,O+,Orthopedics,Dr. Cruz,Discharged,HMO,ICU,35,232751.25,40,2024-02-22,2024-04-02
+PH01070,Male,B-,Dermatology,Dr. Cruz,Admitted,PhilHealth,Semi-Private,77,209558.1,5,2023-04-06,2023-04-11
+PH01071,Male,O+,Emergency,Dr. Cruz,Under Observation,Credit Card,General,52,248879.94,13,2023-08-19,2023-09-01
+PH01072,Female,O+,Pediatrics,Dr. Garcia,Discharged,HMO,General,31,7597.01,32,2023-04-27,2023-05-29
+PH01073,Female,A+,Neurology,Dr. Bautista,Admitted,Credit Card,Pay Ward,87,29988.82,16,2024-04-17,2024-05-03
+PH01074,Male,A-,Pediatrics,Dr. Reyes,Discharged,Credit Card,Pay Ward,68,153148.01,1,2023-05-01,2023-05-02
+PH01075,Male,AB-,Dermatology,Dr. Cruz,Discharged,Senior Citizen Discount,Semi-Private,52,205502.96,13,2024-10-25,2024-11-07
+PH01076,Male,O+,Neurology,Dr. Torres,Admitted,PhilHealth,Private,80,72740.6,11,2023-06-07,2023-06-18
+PH01077,Female,AB-,Dermatology,Dr. Torres,Discharged,Credit Card,ICU,7,61324.35,8,2024-05-25,2024-06-02
+PH01078,Male,O-,Neurology,Dr. Cruz,Discharged,PhilHealth,Private,22,197170.0,25,2023-10-26,2023-11-20
+PH01079,Female,O+,Pediatrics,Dr. Dela Rosa,Discharged,Senior Citizen Discount,Semi-Private,93,15982.7,40,2024-06-05,2024-07-15
+PH01080,Male,B+,Neurology,Dr. Cruz,Discharged,PhilHealth,Semi-Private,75,93606.9,32,2023-10-07,2023-11-08
+PH01081,Male,A-,Neurology,Dr. Reyes,Discharged,HMO,Private,56,127440.69,24,2024-03-01,2024-03-25
+PH01082,Male,B+,Orthopedics,Dr. Cruz,Under Observation,Credit Card,ICU,58,140966.47,28,2024-05-09,2024-06-06
+PH01083,Male,AB-,Oncology,Dr. Reyes,Discharged,PhilHealth,Private,93,182696.56,14,2024-04-28,2024-05-12
+PH01084,Female,AB-,Oncology,Dr. Torres,Discharged,Cash,Pay Ward,64,90001.74,3,2023-09-07,2023-09-10
+PH01085,Female,A-,Emergency,Dr. Cruz,Discharged,PhilHealth,General,12,153945.72,36,2024-04-12,2024-05-18
+PH01086,Male,AB-,Emergency,Dr. Garcia,Admitted,Credit Card,Pay Ward,7,147173.1,27,2024-07-18,2024-08-14
+PH01087,Male,B+,Orthopedics,Dr. Lim,Admitted,Senior Citizen Discount,General,55,137808.79,20,2023-05-29,2023-06-18
+PH01088,Female,O+,Emergency,Dr. Garcia,Admitted,Senior Citizen Discount,Semi-Private,62,160839.86,15,2024-01-28,2024-02-12
+PH01089,Female,O+,Dermatology,Dr. Torres,Under Observation,Credit Card,ICU,90,66343.39,27,2023-07-15,2023-08-11
+PH01090,Female,A+,Pediatrics,Dr. Reyes,Under Observation,HMO,Private,73,22992.89,41,2024-09-05,2024-10-16
+PH01091,Female,O-,Cardiology,Dr. Garcia,Discharged,HMO,ICU,77,31579.37,28,2024-06-04,2024-07-02
+PH01092,Male,AB-,Dermatology,Dr. Reyes,Discharged,Senior Citizen Discount,Private,55,57696.43,25,2023-05-20,2023-06-14
+PH01093,Female,B+,Cardiology,Dr. Garcia,Under Observation,Senior Citizen Discount,Pay Ward,36,126049.09,42,2023-03-13,2023-04-24
+PH01094,Male,AB-,Cardiology,Dr. Garcia,Deceased,Credit Card,Pay Ward,89,210429.8,44,2023-10-10,2023-11-23
+PH01095,Female,AB-,Orthopedics,Dr. Reyes,Referred,HMO,Private,24,175920.75,33,2024-02-29,2024-04-02
+PH01096,Female,B-,Dermatology,Dr. Bautista,Discharged,Senior Citizen Discount,ICU,44,197682.07,14,2023-12-15,2023-12-29
+PH01097,Female,A+,Orthopedics,Dr. Garcia,Discharged,HMO,Private,17,89041.95,8,2024-06-03,2024-06-11
+PH01098,Female,B+,Neurology,Dr. Cruz,Discharged,Senior Citizen Discount,Semi-Private,2,102354.13,14,2023-10-01,2023-10-15
+PH01099,Female,B+,Cardiology,Dr. Lim,Admitted,PhilHealth,Pay Ward,13,99633.11,1,2023-01-03,2023-01-04
+PH01100,Male,AB-,Pediatrics,Dr. Torres,Discharged,Cash,Semi-Private,31,49584.55,16,2023-10-17,2023-11-02
+PH01101,Male,A+,Emergency,Dr. Bautista,Discharged,PhilHealth,Pay Ward,93,17181.73,18,2023-11-02,2023-11-20
+PH01102,Female,O+,Pediatrics,Dr. Reyes,Under Observation,Senior Citizen Discount,Pay Ward,28,148547.19,7,2024-08-24,2024-08-31
+PH01103,Female,B+,Emergency,Dr. Bautista,Discharged,Cash,General,60,247325.74,15,2024-08-16,2024-08-31
+PH01104,Male,O+,Cardiology,Dr. Santos,Under Observation,Cash,Semi-Private,27,43373.77,24,2024-11-06,2024-11-30
+PH01105,Female,A+,Cardiology,Dr. Santos,Discharged,Senior Citizen Discount,Semi-Private,15,13577.84,13,2024-05-16,2024-05-29
+PH01106,Female,O+,Cardiology,Dr. Garcia,Discharged,Senior Citizen Discount,General,79,195323.86,9,2023-06-02,2023-06-11
+PH01107,Male,A-,Orthopedics,Dr. Garcia,Discharged,HMO,ICU,33,64641.33,15,2024-04-02,2024-04-17
+PH01108,Female,B-,Dermatology,Dr. Cruz,Under Observation,Senior Citizen Discount,Semi-Private,20,207751.66,35,2024-07-05,2024-08-09
+PH01109,Female,AB+,Emergency,Dr. Lim,Discharged,Credit Card,Private,42,176576.29,24,2024-05-10,2024-06-03
+PH01110,Male,B+,Dermatology,Dr. Torres,Discharged,Senior Citizen Discount,General,12,236527.04,33,2023-12-20,2024-01-22
+PH01111,Male,O-,Orthopedics,Dr. Bautista,Referred,Credit Card,Semi-Private,73,103413.95,16,2023-12-07,2023-12-23
+PH01112,Male,B-,Orthopedics,Dr. Santos,Discharged,Senior Citizen Discount,ICU,23,166168.52,8,2024-07-19,2024-07-27
+PH01113,Female,AB+,Oncology,Dr. Garcia,Admitted,HMO,Semi-Private,72,117283.99,29,2024-07-10,2024-08-08
+PH01114,Male,O+,Pediatrics,Dr. Dela Rosa,Admitted,Credit Card,Pay Ward,14,158386.0,23,2024-01-22,2024-02-14
+PH01115,Male,B+,Pediatrics,Dr. Dela Rosa,Discharged,PhilHealth,Private,91,113500.53,31,2024-04-11,2024-05-12
+PH01116,Male,O+,Neurology,Dr. Torres,Admitted,Credit Card,General,25,48780.8,40,2023-11-26,2024-01-05
+PH01117,Male,A-,Orthopedics,Dr. Bautista,Discharged,HMO,Pay Ward,77,127958.56,14,2023-07-13,2023-07-27
+PH01118,Male,A+,Emergency,Dr. Garcia,Admitted,Credit Card,ICU,85,133088.88,30,2023-09-02,2023-10-02
+PH01119,Male,B+,Oncology,Dr. Garcia,Discharged,Senior Citizen Discount,Pay Ward,31,203029.75,39,2024-08-08,2024-09-16
+PH01120,Female,AB+,Oncology,Dr. Santos,Admitted,Senior Citizen Discount,Pay Ward,54,184409.14,27,2024-01-28,2024-02-24
+PH01121,Female,AB+,Dermatology,Dr. Santos,Discharged,HMO,ICU,5,166620.32,16,2023-08-28,2023-09-13
+PH01122,Male,A-,Pediatrics,Dr. Garcia,Admitted,Cash,Pay Ward,13,30120.0,6,2024-02-25,2024-03-02
+PH01123,Male,A-,Orthopedics,Dr. Reyes,Discharged,Senior Citizen Discount,General,28,180712.84,33,2023-02-14,2023-03-19
+PH01124,Male,AB-,Neurology,Dr. Garcia,Discharged,PhilHealth,Semi-Private,43,126075.68,44,2023-11-22,2024-01-05
+PH01125,Female,B+,Orthopedics,Dr. Torres,Discharged,HMO,Pay Ward,89,223736.68,18,2024-04-29,2024-05-17
+PH01126,Female,O+,Dermatology,Dr. Garcia,Discharged,Credit Card,General,47,230127.99,16,2024-01-26,2024-02-11
+PH01127,Female,O-,Cardiology,Dr. Cruz,Under Observation,Credit Card,Semi-Private,71,15678.83,12,2024-01-31,2024-02-12
+PH01128,Female,AB+,Orthopedics,Dr. Lim,Discharged,PhilHealth,Semi-Private,38,205519.11,20,2024-11-10,2024-11-30
+PH01129,Female,AB+,Dermatology,Dr. Cruz,Referred,Senior Citizen Discount,Pay Ward,67,11348.95,40,2024-10-29,2024-12-08
+PH01130,Female,A-,Cardiology,Dr. Cruz,Referred,HMO,General,62,93058.07,29,2023-06-05,2023-07-04
+PH01131,Female,B-,Cardiology,Dr. Reyes,Admitted,PhilHealth,Pay Ward,39,136490.39,30,2024-05-22,2024-06-21
+PH01132,Female,A-,Neurology,Dr. Reyes,Discharged,Senior Citizen Discount,ICU,37,38729.0,26,2023-02-07,2023-03-05
+PH01133,Female,O-,Emergency,Dr. Dela Rosa,Discharged,HMO,Semi-Private,86,187085.83,22,2023-05-10,2023-06-01
+PH01134,Male,O+,Pediatrics,Dr. Garcia,Under Observation,Credit Card,Pay Ward,8,4071.97,33,2024-05-29,2024-07-01
+PH01135,Male,O+,Orthopedics,Dr. Cruz,Discharged,HMO,Semi-Private,81,43812.56,39,2024-08-27,2024-10-05
+PH01136,Male,B-,Cardiology,Dr. Reyes,Discharged,Cash,General,52,146037.61,29,2023-12-06,2024-01-04
+PH01137,Male,AB+,Orthopedics,Dr. Santos,Admitted,HMO,Private,91,179168.12,22,2023-04-13,2023-05-05
+PH01138,Female,A-,Emergency,Dr. Garcia,Under Observation,Cash,Pay Ward,33,229327.49,13,2024-03-26,2024-04-08
+PH01139,Female,AB-,Pediatrics,Dr. Torres,Under Observation,HMO,Pay Ward,81,176963.17,9,2023-04-13,2023-04-22
+PH01140,Male,O+,Emergency,Dr. Lim,Discharged,Cash,Semi-Private,42,168601.26,24,2024-06-22,2024-07-16
+PH01141,Female,O-,Pediatrics,Dr. Bautista,Admitted,Credit Card,General,76,99796.6,15,2024-04-12,2024-04-27
+PH01142,Male,B+,Oncology,Dr. Garcia,Discharged,Senior Citizen Discount,ICU,27,2318.54,36,2023-01-16,2023-02-21
+PH01143,Female,A+,Pediatrics,Dr. Bautista,Discharged,Cash,General,8,31799.5,13,2023-05-28,2023-06-10
+PH01144,Male,A+,Neurology,Dr. Cruz,Referred,Cash,Pay Ward,23,134569.53,27,2024-02-24,2024-03-22
+PH01145,Female,A+,Emergency,Dr. Lim,Discharged,Credit Card,ICU,64,169432.21,44,2024-11-01,2024-12-15
+PH01146,Female,AB-,Cardiology,Dr. Bautista,Discharged,Cash,General,93,105527.17,37,2023-06-08,2023-07-15
+PH01147,Male,AB+,Oncology,Dr. Cruz,Discharged,PhilHealth,Private,20,183208.39,7,2023-03-18,2023-03-25
+PH01148,Female,A-,Neurology,Dr. Santos,Referred,Credit Card,Semi-Private,16,131421.85,8,2024-04-25,2024-05-03
+PH01149,Male,B-,Orthopedics,Dr. Bautista,Under Observation,PhilHealth,General,17,20395.7,37,2023-09-29,2023-11-05
+PH01150,Male,AB-,Emergency,Dr. Lim,Admitted,Credit Card,General,80,49620.03,41,2023-12-13,2024-01-23
+PH01151,Male,AB-,Dermatology,Dr. Dela Rosa,Under Observation,Cash,Private,19,210319.56,14,2024-09-30,2024-10-14
+PH01152,Male,O+,Dermatology,Dr. Garcia,Discharged,PhilHealth,Pay Ward,8,181778.36,12,2024-02-12,2024-02-24
+PH01153,Female,B+,Cardiology,Dr. Cruz,Discharged,Cash,Semi-Private,38,223900.97,36,2024-10-27,2024-12-02
+PH01154,Female,AB-,Pediatrics,Dr. Garcia,Discharged,Credit Card,General,38,31154.2,40,2023-03-24,2023-05-03
+PH01155,Female,O-,Cardiology,Dr. Lim,Discharged,Cash,ICU,53,247575.19,17,2023-12-03,2023-12-20
+PH01156,Male,B+,Dermatology,Dr. Reyes,Discharged,PhilHealth,General,93,53932.87,40,2024-11-21,2024-12-31
+PH01157,Female,O-,Orthopedics,Dr. Cruz,Referred,PhilHealth,Semi-Private,90,4921.41,29,2024-06-30,2024-07-29
+PH01158,Male,AB+,Oncology,Dr. Bautista,Discharged,Cash,General,31,249360.89,27,2024-01-25,2024-02-21
+PH01159,Female,A-,Oncology,Dr. Cruz,Discharged,HMO,Private,44,71706.32,1,2023-11-21,2023-11-22
+PH01160,Female,A+,Emergency,Dr. Garcia,Discharged,Credit Card,General,60,167668.82,34,2024-10-03,2024-11-06
+PH01161,Female,AB-,Oncology,Dr. Santos,Discharged,Credit Card,General,76,45817.21,4,2024-05-14,2024-05-18
+PH01162,Male,A-,Emergency,Dr. Cruz,Referred,Cash,ICU,17,145896.68,24,2024-07-08,2024-08-01
+PH01163,Female,AB+,Emergency,Dr. Bautista,Discharged,HMO,Private,79,226200.68,21,2023-02-06,2023-02-27
+PH01164,Female,B-,Emergency,Dr. Reyes,Discharged,PhilHealth,Private,73,81404.93,33,2024-09-24,2024-10-27
+PH01165,Male,B-,Dermatology,Dr. Dela Rosa,Under Observation,Senior Citizen Discount,General,39,168222.99,7,2023-03-12,2023-03-19
+PH01166,Female,AB+,Dermatology,Dr. Torres,Discharged,Senior Citizen Discount,ICU,42,48600.09,1,2023-08-29,2023-08-30
+PH01167,Male,O-,Pediatrics,Dr. Santos,Discharged,Cash,General,48,156949.26,41,2024-10-08,2024-11-18
+PH01168,Female,O+,Neurology,Dr. Dela Rosa,Discharged,HMO,General,12,85439.69,3,2024-12-01,2024-12-04
+PH01169,Male,O+,Emergency,Dr. Reyes,Admitted,HMO,Semi-Private,89,54379.65,44,2023-10-22,2023-12-05
+PH01170,Male,O-,Emergency,Dr. Cruz,Deceased,Credit Card,Semi-Private,18,79669.15,15,2023-08-21,2023-09-05
+PH01171,Female,B-,Neurology,Dr. Garcia,Under Observation,PhilHealth,ICU,79,46352.58,31,2023-04-03,2023-05-04
+PH01172,Male,B-,Cardiology,Dr. Lim,Discharged,HMO,Pay Ward,6,225675.19,16,2024-03-20,2024-04-05
+PH01173,Male,AB-,Emergency,Dr. Garcia,Under Observation,Senior Citizen Discount,Semi-Private,43,100502.35,10,2023-04-11,2023-04-21
+PH01174,Male,B-,Pediatrics,Dr. Dela Rosa,Discharged,PhilHealth,Pay Ward,35,62829.27,29,2024-10-10,2024-11-08
+PH01175,Male,A-,Oncology,Dr. Bautista,Discharged,PhilHealth,Private,54,113205.14,6,2023-04-13,2023-04-19
+PH01176,Male,B-,Oncology,Dr. Garcia,Discharged,Cash,Semi-Private,62,81492.97,29,2024-03-30,2024-04-28
+PH01177,Male,B+,Orthopedics,Dr. Santos,Discharged,HMO,Semi-Private,69,186615.97,17,2023-06-20,2023-07-07
+PH01178,Female,AB-,Orthopedics,Dr. Garcia,Discharged,Cash,ICU,82,242862.54,22,2023-11-03,2023-11-25
+PH01179,Male,A+,Oncology,Dr. Bautista,Admitted,HMO,Pay Ward,16,110632.35,24,2023-01-30,2023-02-23
+PH01180,Male,B-,Oncology,Dr. Torres,Referred,Credit Card,Semi-Private,8,215536.28,17,2023-02-17,2023-03-06
+PH01181,Female,O-,Dermatology,Dr. Cruz,Discharged,Cash,Semi-Private,89,142334.04,21,2023-11-29,2023-12-20
+PH01182,Female,A+,Pediatrics,Dr. Lim,Discharged,Cash,ICU,90,40994.44,11,2023-02-27,2023-03-10
+PH01183,Female,A-,Neurology,Dr. Dela Rosa,Discharged,Senior Citizen Discount,ICU,86,173274.44,7,2023-10-28,2023-11-04
+PH01184,Female,O-,Orthopedics,Dr. Cruz,Discharged,Cash,Pay Ward,31,129331.76,42,2024-01-03,2024-02-14
+PH01185,Female,A+,Dermatology,Dr. Garcia,Admitted,HMO,Private,10,163350.42,39,2024-01-19,2024-02-27
+PH01186,Female,O-,Dermatology,Dr. Reyes,Discharged,Senior Citizen Discount,Private,56,222642.48,5,2024-03-17,2024-03-22
+PH01187,Female,A-,Neurology,Dr. Cruz,Under Observation,Cash,General,76,111227.77,44,2023-05-30,2023-07-13
+PH01188,Male,AB-,Dermatology,Dr. Torres,Discharged,Cash,Semi-Private,92,225492.05,21,2023-09-08,2023-09-29
+PH01189,Male,B+,Pediatrics,Dr. Garcia,Discharged,Credit Card,Pay Ward,70,188165.92,18,2024-06-27,2024-07-15
+PH01190,Female,A-,Oncology,Dr. Lim,Discharged,Cash,Semi-Private,20,123174.02,35,2024-02-26,2024-04-01
+PH01191,Male,A-,Emergency,Dr. Bautista,Discharged,PhilHealth,Pay Ward,5,151599.09,20,2024-08-02,2024-08-22
+PH01192,Male,O-,Neurology,Dr. Torres,Discharged,Senior Citizen Discount,Pay Ward,23,82744.12,15,2024-11-29,2024-12-14
+PH01193,Male,AB-,Oncology,Dr. Garcia,Admitted,PhilHealth,Pay Ward,9,245932.13,5,2023-07-04,2023-07-09
+PH01194,Female,AB+,Oncology,Dr. Torres,Discharged,Senior Citizen Discount,Semi-Private,58,167503.09,13,2023-06-24,2023-07-07
+PH01195,Female,O+,Cardiology,Dr. Cruz,Admitted,Credit Card,ICU,59,12874.02,12,2023-06-29,2023-07-11
+PH01196,Male,B-,Neurology,Dr. Lim,Discharged,Cash,Semi-Private,93,83002.23,21,2023-03-22,2023-04-12
+PH01197,Female,B-,Dermatology,Dr. Bautista,Discharged,Cash,Pay Ward,80,156581.98,37,2024-09-16,2024-10-23
+PH01198,Male,B+,Emergency,Dr. Garcia,Discharged,Cash,General,54,15970.65,6,2024-01-27,2024-02-02
+PH01199,Male,B+,Neurology,Dr. Santos,Under Observation,Senior Citizen Discount,Private,46,7923.28,7,2024-09-26,2024-10-03
+PH01200,Male,B-,Dermatology,Dr. Dela Rosa,Discharged,Cash,Pay Ward,22,113606.01,26,2024-11-30,2024-12-26
